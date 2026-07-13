@@ -1,0 +1,2369 @@
+[
+  {
+    "dashboard_id": 10101,
+    "menu_id": 101,
+    "menu_path": "Precios e inflación > Inflación y meta",
+    "name": "Serie histórica  (Información Anual disponible desde 1991 hasta 2026)",
+    "url_slug": "inflacion_y_meta",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F1_Inflacion_y_meta%2F1_Inflacion_y_meta",
+    "info": "853"
+  },
+  {
+    "dashboard_id": 1020102,
+    "menu_id": 10201,
+    "menu_path": "Precios e inflación > Índice de Precios al Consumidor (IPC) > Base 2018",
+    "name": "Por ciudad  (Información Mensual disponible desde julio de 1954 hasta junio de 2026)",
+    "url_slug": "ipc_por_ciudad_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F2_Indice_de_precios_al_consumidor%2F2_IPC_base_2018%2F1_IPC_2018_por_ciudad",
+    "info": "15000"
+  },
+  {
+    "dashboard_id": 1020101,
+    "menu_id": 10201,
+    "menu_path": "Precios e inflación > Índice de Precios al Consumidor (IPC) > Base 2018",
+    "name": "Total y por división de gasto  (Información Mensual disponible desde julio de 1954 hasta junio de 2026)",
+    "url_slug": "ipc_por_division_de_gasto_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F2_Indice_de_precios_al_consumidor%2F2_IPC_base_2018%2F2_IPC_2018_por_division_de_gasto",
+    "info": "15000"
+  },
+  {
+    "dashboard_id": 1020202,
+    "menu_id": 10202,
+    "menu_path": "Precios e inflación > Índice de Precios al Consumidor (IPC) > Base 2008",
+    "name": "Por ciudad  (Serie no vigente desde julio de 1954 hasta diciembre de 2018)",
+    "url_slug": "ipc_por_ciudad_base_2008",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F2_Indice_de_precios_al_consumidor%2F1_IPC_base_2008%2F1_Indice_de_precios_al_consumidor_IPC_base_2008_por_ciudad",
+    "info": "Serie no vigente desde julio de 1954 hasta diciembre de 2018"
+  },
+  {
+    "dashboard_id": 1020201,
+    "menu_id": 10202,
+    "menu_path": "Precios e inflación > Índice de Precios al Consumidor (IPC) > Base 2008",
+    "name": "Total y por división de gasto  (Serie no vigente desde enero de 1988 hasta diciembre de 2018)",
+    "url_slug": "ipc_total_y_por_division_de_gasto_base_2008",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F2_Indice_de_precios_al_consumidor%2F1_IPC_base_2008%2F2_Indice_de_precios_al_consumidor_IPC_base_2008_total_y_por_division_de_gasto",
+    "info": "Serie no vigente desde enero de 1988 hasta diciembre de 2018"
+  },
+  {
+    "dashboard_id": 1030105,
+    "menu_id": 10301,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2014",
+    "name": "Según actividad económica  (Información Mensual disponible desde junio de 1999 hasta junio de 2026)",
+    "url_slug": "ipp_resumen_segun_actividad_economica_base_2014",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F3_IPP_base_2014%2F2_IPP_2014_Resumen_segun_actividad_economica",
+    "info": "3"
+  },
+  {
+    "dashboard_id": 1030104,
+    "menu_id": 10301,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2014",
+    "name": "Divisiones según procedencia de bienes  (Información Mensual disponible desde junio de 1999 hasta junio de 2026)",
+    "url_slug": "ipp_divisiones_segun_procedencia_bienes_base_2014",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F3_IPP_base_2014%2F5_IPP_2014_Divisiones_segun_procedencia_bienes",
+    "info": "3"
+  },
+  {
+    "dashboard_id": 1030103,
+    "menu_id": 10301,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2014",
+    "name": "Resumen según procedencia de bienes  (Información Mensual disponible desde enero de 1970 hasta junio de 2026)",
+    "url_slug": "ipp_resumen_segun_procedencia_de_bienes_base_2014",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F3_IPP_base_2014%2F3_IPP_2014_Resumen_segun_procedencia_de_bienes",
+    "info": "353"
+  },
+  {
+    "dashboard_id": 1030102,
+    "menu_id": 10301,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2014",
+    "name": "Resumen según uso o destino económico de bienes  (Información Mensual disponible desde enero de 1970 hasta junio de 2026)",
+    "url_slug": "ipp_resumen_segun_uso_o_destino_economico_de_bienes_base_2014",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F3_IPP_base_2014%2F4_IPP_2014_Resumen_segun_uso_o_destino_economico_de_bienes",
+    "info": "353"
+  },
+  {
+    "dashboard_id": 1030101,
+    "menu_id": 10301,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2014",
+    "name": "Total  (Información Mensual disponible desde junio de 1999 hasta junio de 2026)",
+    "url_slug": "ipp_total_base_2014",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F3_IPP_base_2014%2F1_IPP_2014_Total",
+    "info": "3"
+  },
+  {
+    "dashboard_id": 1030204,
+    "menu_id": 10302,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 1999",
+    "name": "Según actividad económica  (Serie no vigente desde enero de 1970 hasta diciembre de 2014)",
+    "url_slug": "ipp_segun_actividad_economica_base_1999",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F2_IPP_base_1999%2F1_IPP_base_1999_segun_actividad_economica",
+    "info": "Serie no vigente desde enero de 1970 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030203,
+    "menu_id": 10302,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 1999",
+    "name": "Divisiones según procedencia de bienes  (Serie no vigente desde diciembre de 1990 hasta diciembre de 2014)",
+    "url_slug": "ipp_por_divisiones_segun_procedencia_de_los_bienes_base_1999",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F2_IPP_base_1999%2F2_IPP_base_1999_segun_procedencia_de_bienes",
+    "info": "Serie no vigente desde diciembre de 1990 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030202,
+    "menu_id": 10302,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 1999",
+    "name": "Resumen según procedencia de bienes  (Serie no vigente desde enero de 1970 hasta diciembre de 2014)",
+    "url_slug": "ipp_segun_procedencia_de_bienes_base_1999",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F2_IPP_base_1999%2F3_IPP_base_1999_por_divisiones_segun_procedencia_de_los_bienes",
+    "info": "Serie no vigente desde enero de 1970 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030201,
+    "menu_id": 10302,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 1999",
+    "name": "Resumen según uso o destino económico de bienes  (Serie no vigente desde enero de 1970 hasta diciembre de 2014)",
+    "url_slug": "ipp_por_uso_o_destino_economico_de_bienes_base_1999",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F2_IPP_base_1999%2F4_IPP_base_1999_por_uso_o_destino_economico_de_bienes",
+    "info": "Serie no vigente desde enero de 1970 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030304,
+    "menu_id": 10303,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2006",
+    "name": "Según actividad económica  (Serie no vigente desde diciembre de 2006 hasta diciembre de 2014)",
+    "url_slug": "ipp_segun_actividad_economica_base_2006",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F1_IPP_base_2006%2F1_IPP_2006_Segun_actividad_economica",
+    "info": "Serie no vigente desde diciembre de 2006 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030303,
+    "menu_id": 10303,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2006",
+    "name": "Divisiones según procedencia de bienes  (Serie no vigente desde diciembre de 2006 hasta diciembre de 2014)",
+    "url_slug": "ipp_por_divisiones_y_procedencia_de_los_bienes_base_2006",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F1_IPP_base_2006%2F4_IPP_2006_Por_divisiones_y_procedencia_de_los_bienes",
+    "info": "Serie no vigente desde diciembre de 2006 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030302,
+    "menu_id": 10303,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2006",
+    "name": "Resumen según procedencia de bienes  (Serie no vigente desde diciembre de 2006 hasta diciembre de 2014)",
+    "url_slug": "ipp_procedencia_de_los_bienes_base_2006",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F1_IPP_base_2006%2F3_IPP_2006_procedencia_de_los_bienes",
+    "info": "Serie no vigente desde diciembre de 2006 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 1030301,
+    "menu_id": 10303,
+    "menu_path": "Precios e inflación > Índice de Precios del Productor (IPP) > Base 2006",
+    "name": "Resumen según uso o destino económico de bienes  (Serie no vigente desde diciembre de 2006 hasta diciembre de 2014)",
+    "url_slug": "ipp_segun_uso_o_destino_economico_base_2006",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F4_Indice_de_precios_del_productor%2F1_IPP_base_2006%2F2_IPP_2006_Segun_uso_o_destino_economico",
+    "info": "Serie no vigente desde diciembre de 2006 hasta diciembre de 2014"
+  },
+  {
+    "dashboard_id": 10411,
+    "menu_id": 1041,
+    "menu_path": "Precios e inflación > Índices de precios de la vivienda > Índice de precios de vivienda nueva (IPVNBR)",
+    "name": "Serie histórica  (Información Mensual disponible desde enero de 2004 hasta mayo de 2026)",
+    "url_slug": "indice_de_precios_vivienda_nueva_banco_republica_ipvnbr",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F5_Indice_de_precios_de_la_vivienda%2F1_IPVN_Indice_de_precios_de_vivienda_nueva%2F1_Indice_de_Precios_de_la_Vivienda_Nueva_Banco_de_la_Republica_IPVNBR",
+    "info": "17260"
+  },
+  {
+    "dashboard_id": 10422,
+    "menu_id": 1042,
+    "menu_path": "Precios e inflación > Índices de precios de la vivienda > Índice de precios de vivienda usada (IPVU)",
+    "name": "Serie histórica anual por ciudad y total nacional  (Información Anual disponible desde 1988 hasta 2025)",
+    "url_slug": "ipvu_indice_nominal_y_real_total_por_ciudad_vis_y_no_vis",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F5_Indice_de_precios_de_la_vivienda%2F2_IPVU_Indice_de_precios_de_la_vivienda_usada%2F1_IPVU_Indice_nominal_y_real_Total_por_ciudad_VIS_y_no_VIS_periodicidad_anual",
+    "info": "17540"
+  },
+  {
+    "dashboard_id": 10421,
+    "menu_id": 1042,
+    "menu_path": "Precios e inflación > Índices de precios de la vivienda > Índice de precios de vivienda usada (IPVU)",
+    "name": "Serie histórica trimestral  (Información Anual disponible desde 1988 hasta 2025)",
+    "url_slug": "ipvu_indice_nominal_y_real",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F5_Indice_de_precios_de_la_vivienda%2F2_IPVU_Indice_de_precios_de_la_vivienda_usada%2F2_IPVU_Indice_nominal_y_real_periodicidad_trimestral",
+    "info": "17540"
+  },
+  {
+    "dashboard_id": 10501,
+    "menu_id": 105,
+    "menu_path": "Precios e inflación > Unidad de valor real (UVR)",
+    "name": "Serie histórica  (Información Diaria disponible desde 01 de enero  de  2000 hasta 15 de agosto  de  2026)",
+    "url_slug": "unidad_valor_real_uvr",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F6_Unidad_de_Valor_Real%2F1_Unidad_de_Valor_Real_UVR",
+    "info": "850"
+  },
+  {
+    "dashboard_id": 10500,
+    "menu_id": 105,
+    "menu_path": "Precios e inflación > Unidad de valor real (UVR)",
+    "name": "Valores de la Unidad de Valor Real (UVR) vigentes (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/precios_e_inflacion/unidad_valor_real_uvr/datos_estadisticos_uvr.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 10601011,
+    "menu_id": 10601,
+    "menu_path": "Precios e inflación > Inflación básica > Base 2008",
+    "name": "Indicadores de inflación básica  (Serie no vigente desde diciembre de 1998 hasta diciembre de 2018)",
+    "url_slug": "indicadores_de_inflacion_basica_base_2008",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F3_Inflacion_basica%2F3_Indicadores_de_inflacion_basica_base_2008",
+    "info": "Serie no vigente desde diciembre de 1998 hasta diciembre de 2018"
+  },
+  {
+    "dashboard_id": 10602012,
+    "menu_id": 10602,
+    "menu_path": "Precios e inflación > Inflación básica > Base 2018",
+    "name": "Indicadores de inflación básica - Metodología 2020  (Información Mensual disponible desde marzo de 1983 hasta junio de 2026)",
+    "url_slug": "indicadores_de_inflacion_basica_metodologia_2020_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F3_Inflacion_basica%2F1_Indicadores_de_inflacion_basica_Metodologia_2020_base_2018",
+    "info": "15390"
+  },
+  {
+    "dashboard_id": 10602011,
+    "menu_id": 10602,
+    "menu_path": "Precios e inflación > Inflación básica > Base 2018",
+    "name": "Indicadores de inflación básica - Metodología 2008  (Serie no vigente desde enero de 1999 hasta noviembre de 2020)",
+    "url_slug": "indicadores_de_inflacion_basica_metodologia_2008_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F3_Inflacion_basica%2F2_Indicadores_de_inflacion_basica_Metodologia_2008_base_2018",
+    "info": "Serie no vigente desde enero de 1999 hasta noviembre de 2020"
+  },
+  {
+    "dashboard_id": 10708,
+    "menu_id": 107,
+    "menu_path": "Precios e inflación > Metales preciosos",
+    "name": "Precios para liquidar impuestos o regalías de explotación - Oro, Plata y Platino  (Información mensual disponible desde julio de 1998)",
+    "url_slug": "impuesto_a_la_explotacion_de_oro_plata_platino",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F7_Metales_preciosos%2F1_Precios_base_para_liquidar_los_impuestos_o_regalias_a_la_explotacion_de_Oro_Plata_Platino_datos_mensuales",
+    "info": "Información mensual disponible desde julio de 1998"
+  },
+  {
+    "dashboard_id": 10801,
+    "menu_id": 108,
+    "menu_path": "Precios e inflación > Unidad de poder adquisitivo constante (UPAC)",
+    "name": "Serie histórica  (Serie no vigente desde 15 de septiembre de 1972 hasta el 31 de diciembre de 1999)",
+    "url_slug": "upac",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F8_Unidad_de_Poder_Adquisitivo_UPAC%2F1_Unidad_de_poder_adquisitivo_constante_UPAC",
+    "info": "Serie no vigente desde 15 de septiembre de 1972 hasta el 31 de diciembre de 1999"
+  },
+  {
+    "dashboard_id": 10912,
+    "menu_id": 1091,
+    "menu_path": "Precios e inflación > Medidas de inflación - Clasificación BANREP > Base 2018",
+    "name": "Indicadores de inflación clasificación BANREP - Metodología 2020",
+    "url_slug": "medidas_inflacion_clasificacion_banrep_canasta_ipc",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F9_Medidas_de_inflacion_Clasificacion_BANREP%2F1_Medidas_inflacion_clasificacion_BANREP_Metodologia2020_base2018_canasta_IPC",
+    "info": "15043"
+  },
+  {
+    "dashboard_id": 10911,
+    "menu_id": 1091,
+    "menu_path": "Precios e inflación > Medidas de inflación - Clasificación BANREP > Base 2018",
+    "name": "Indicadores de inflación clasificación BANREP - Metodología 2008  (Serie no vigente desde enero de 1999 hasta noviembre de 2020)",
+    "url_slug": "medidas_inflacion_clasificacion_banrep_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F9_Medidas_de_inflacion_Clasificacion_BANREP%2F2_Medidas_inflacion_clasificacion_BANREP_Metodologia2008_base2018_Sin_alimentos_clasificacion_transable_no_transable_y_regulados",
+    "info": "Serie no vigente desde enero de 1999 hasta noviembre de 2020"
+  },
+  {
+    "dashboard_id": 10910,
+    "menu_id": 1091,
+    "menu_path": "Precios e inflación > Medidas de inflación - Clasificación BANREP > Base 2018",
+    "name": "Nuevas clasificaciones IPC - Metodología 2020",
+    "url_slug": "nuevas_clasificaciones_ipc_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F3_Inflacion_basica%2F4_Nuevas_clasificaciones_IPC_base_2018",
+    "info": ""
+  },
+  {
+    "dashboard_id": 10909,
+    "menu_id": 1091,
+    "menu_path": "Precios e inflación > Medidas de inflación - Clasificación BANREP > Base 2018",
+    "name": "Clasificaciones IPC - Metodología 2008",
+    "url_slug": "clasificaciones_ipc_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F3_Inflacion_basica%2F6_Clasificaciones_IPC_base_2018",
+    "info": ""
+  },
+  {
+    "dashboard_id": 109201,
+    "menu_id": 1092,
+    "menu_path": "Precios e inflación > Medidas de inflación - Clasificación BANREP > Base 2008",
+    "name": "Indicadores de inflación clasificación BANREP  (Serie no vigente desde enero de 1999 hasta noviembre de 2018)",
+    "url_slug": "medidas_inflacion_clasificacion_banrep_base_2008",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F9_Medidas_de_inflacion_Clasificacion_BANREP%2F3_Medidas_inflacion_clasificacion_BANREP_base2008_Sin_alimentos_clasificacion_transable_no_transable_y_regulados",
+    "info": "Serie no vigente desde enero de 1999 hasta noviembre de 2018"
+  },
+  {
+    "dashboard_id": 109200,
+    "menu_id": 1092,
+    "menu_path": "Precios e inflación > Medidas de inflación - Clasificación BANREP > Base 2008",
+    "name": "Clasificaciones IPC",
+    "url_slug": "clasificaciones_ipc_base_2008",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F1_Precios_e_Inflacion%2F3_Inflacion_basica%2F5_Clasificaciones_IPC_base_2008",
+    "info": ""
+  },
+  {
+    "dashboard_id": 2010113,
+    "menu_id": 201011,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de captación > Diarias",
+    "name": "Serie histórica operaciones interbancarias y repos  (Serie disponible a partir de 6 de octubre de 2025)",
+    "url_slug": "tasas_de_captacion_operaciones_interbancarias",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F1_Tasas_de_captacion%2F3_Tasas_de_captacion_serie_historica_operaciones_%20interbancarias_y_repos_diarios",
+    "info": "Serie disponible a partir de 6 de octubre de 2025"
+  },
+  {
+    "dashboard_id": 2010112,
+    "menu_id": 201011,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de captación > Diarias",
+    "name": "Serie empalmada  (Serie disponible a partir de 6 de octubre de 2025)",
+    "url_slug": "tasas_de_captacion_serie_empalmada_diaria",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F1_Tasas_de_captacion%2F1_Tasas_de_captacion_serie_empalmada_diaria",
+    "info": "Serie disponible a partir de 6 de octubre de 2025"
+  },
+  {
+    "dashboard_id": 2010111,
+    "menu_id": 201011,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de captación > Diarias",
+    "name": "Serie no empalmada  (Serie no vigente desde 8 de enero de 2002 hasta el 31 de marzo de 2008)",
+    "url_slug": "tasas_de_captacion_no_empalmada_diaria",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F1_Tasas_de_captacion%2F2_Tasas_de_captacion_serie_historica_no_empalmada_diaria",
+    "info": "Serie no vigente desde 8 de enero de 2002 hasta el 31 de marzo de 2008"
+  },
+  {
+    "dashboard_id": 2010122,
+    "menu_id": 201012,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de captación > Semanales",
+    "name": "Serie histórica por cuenta de ahorro  (Información Semanal disponible desde 16 de enero  de  1984 hasta 19 de julio  de  2026)",
+    "url_slug": "tasas_de_captacion_por_cuenta_de_ahorro_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F1_Tasas_de_captacion%2F4_Tasas_de_captacion_serie_historica_por_cuenta_de_ahorro_semanal",
+    "info": "65"
+  },
+  {
+    "dashboard_id": 2010121,
+    "menu_id": 201012,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de captación > Semanales",
+    "name": "Serie histórica (CDT's a 90 [DTF], 180, 360 días y TCC)  (Información Semanal disponible desde 16 de enero  de  1984 hasta 19 de julio  de  2026)",
+    "url_slug": "tasas_de_captacion_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F1_Tasas_de_captacion%2F5_Tasas_de_captacion_serie_historica_semanal",
+    "info": "65"
+  },
+  {
+    "dashboard_id": 2010131,
+    "menu_id": 201013,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de captación > Mensuales",
+    "name": "Serie histórica  (Información Mensual disponible desde mayo de 1980 hasta junio de 2026)",
+    "url_slug": "tasas_de_captacion_mensual",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/2_Tasas_de_interes_y_sector_financiero/1_Tasas_de_captacion/6_Tasas_de_captacion_serie_historica_mensual",
+    "info": "17334"
+  },
+  {
+    "dashboard_id": 2010202,
+    "menu_id": 20102,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Indicador Bancario de Referencia (IBR)",
+    "name": "Según plazo  (Información disponible desde el 2 de enero de 2008)",
+    "url_slug": "ibr_segun_plazo",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F2_IBR%2F2_IBR_segun_plazo",
+    "info": "Información disponible desde el 2 de enero de 2008"
+  },
+  {
+    "dashboard_id": 2010201,
+    "menu_id": 20102,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Indicador Bancario de Referencia (IBR)",
+    "name": "Según plazo y agente  (Información disponible desde el 2 de enero de 2008)",
+    "url_slug": "ibr_segun_plazo_y_agente",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F2_IBR%2F3_IBR_segun_plazo_y_agente",
+    "info": "Información disponible desde el 2 de enero de 2008"
+  },
+  {
+    "dashboard_id": 2010200,
+    "menu_id": 20102,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Indicador Bancario de Referencia (IBR)",
+    "name": "Tasas de imputación según plazo y agente  (Información disponible desde el 9 de agosto de 2012)",
+    "url_slug": "ibr_tasas_imputacion_por_agente",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F2_IBR%2F4_IBR_tasas_imputacion_por_agente",
+    "info": "Información disponible desde el 9 de agosto de 2012"
+  },
+  {
+    "dashboard_id": 2010301,
+    "menu_id": 20103,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasa Interbancaria (TIB)",
+    "name": "Serie histórica  (Información Diaria disponible desde 01 de abril  de  2008 hasta 09 de julio  de  2026)",
+    "url_slug": "tasa_interbancaria_tib",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F3_TIB%2F1_Tasa_interbancaria_TIB",
+    "info": "89"
+  },
+  {
+    "dashboard_id": 2010413,
+    "menu_id": 201041,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de colocación > Semanales",
+    "name": "Resumen histórico para un tipo de cuenta  (Información Semanal disponible desde 03 de mayo  de  2002 hasta 26 de junio  de  2026)",
+    "url_slug": "tasas_de_colocacion_resumen_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F11_Tasas_de_colocacion%2F1_Tasas_de_colocacion_resumen_historico_para_un_tipo_de_cuenta_semanal",
+    "info": "15110"
+  },
+  {
+    "dashboard_id": 2010412,
+    "menu_id": 201041,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de colocación > Semanales",
+    "name": "Serie histórica del promedio  (Información Semanal disponible desde 03 de mayo  de  2002 hasta 26 de junio  de  2026)",
+    "url_slug": "tasas_de_colocacion_promedio_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F11_Tasas_de_colocacion%2F6_Tasas_de_colocacion_promedio_historico_semanal",
+    "info": "15110"
+  },
+  {
+    "dashboard_id": 2010411,
+    "menu_id": 201041,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de colocación > Semanales",
+    "name": "Histórico por modalidad de crédito  (Información Semanal disponible desde 03 de mayo  de  2002 hasta 26 de junio  de  2026)",
+    "url_slug": "tasas_de_colocacion_modalidad_de_credito_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F11_Tasas_de_colocacion%2F4_Tasas_de_colocacion_historico_por_modalidad_de_credito_semanal",
+    "info": "15110"
+  },
+  {
+    "dashboard_id": 2010423,
+    "menu_id": 201042,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de colocación > Mensuales",
+    "name": "Resumen histórico para un tipo de cuenta  (Información Mensual disponible desde 31 de mayo  de  2002 hasta 30 de junio  de  2026)",
+    "url_slug": "tasas_de_colocacion_resumen_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F11_Tasas_de_colocacion%2F2_Tasas_de_colocacion_resumen_historico_para_un_tipo_de_cuenta_mensual",
+    "info": "15124"
+  },
+  {
+    "dashboard_id": 2010422,
+    "menu_id": 201042,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de colocación > Mensuales",
+    "name": "Serie histórica del promedio  (Información Mensual disponible desde 31 de mayo  de  2002 hasta 30 de junio  de  2026)",
+    "url_slug": "tasas_de_colocacion_promedio_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F11_Tasas_de_colocacion%2F5_Tasas_de_colocacion_promedio_historico_mensual",
+    "info": "15124"
+  },
+  {
+    "dashboard_id": 2010421,
+    "menu_id": 201042,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas de colocación > Mensuales",
+    "name": "Histórico por modalidad de crédito  (Información Mensual disponible desde 31 de mayo  de  2002 hasta 30 de junio  de  2026)",
+    "url_slug": "tasas_de_colocacion_modalidad_de_credito_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F11_Tasas_de_colocacion%2F3_Tasas_de_colocacion_historico_por_modalidad_de_credito_mensual",
+    "info": "15124"
+  },
+  {
+    "dashboard_id": 2010502,
+    "menu_id": 20105,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas TES",
+    "name": "Cero cupón  (Información Diaria disponible desde 02 de enero  de  2003 hasta 03 de julio  de  2026)",
+    "url_slug": "tasa_cero_cupon",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F4_TES%2F1_Tasa_cero_cupon",
+    "info": "15272"
+  },
+  {
+    "dashboard_id": 2010501,
+    "menu_id": 20105,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasas TES",
+    "name": "Betas  (Información Diaria disponible desde 02 de enero  de  2003 hasta 03 de julio  de  2026)",
+    "url_slug": "tasas_tes_betas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F4_TES%2F2_Tasas_Tes_Betas",
+    "info": "15279"
+  },
+  {
+    "dashboard_id": 2010603,
+    "menu_id": 20106,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasa de interés externa PRIME",
+    "name": "Diario  (Información Diaria disponible desde 05 de noviembre  de  1987 hasta 10 de julio  de  2026)",
+    "url_slug": "prime_diario",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F10_PRIME%2F1_Prime_diario",
+    "info": "88"
+  },
+  {
+    "dashboard_id": 2010602,
+    "menu_id": 20106,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasa de interés externa PRIME",
+    "name": "Mensual  (Información Diaria disponible desde 05 de noviembre  de  1987 hasta 10 de julio  de  2026)",
+    "url_slug": "prime_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F10_PRIME%2F2_Prime_mensual",
+    "info": "88"
+  },
+  {
+    "dashboard_id": 2010601,
+    "menu_id": 20106,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés > Tasa de interés externa PRIME",
+    "name": "Anual  (Información Diaria disponible desde 05 de noviembre  de  1987 hasta 10 de julio  de  2026)",
+    "url_slug": "prime_anual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F10_PRIME%2F3_Prime_anual",
+    "info": "88"
+  },
+  {
+    "dashboard_id": 20203,
+    "menu_id": 202,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés de política monetaria",
+    "name": "Serie histórica diaria  (Información Diaria disponible desde 13 de febrero  de  1998 hasta 13 de julio  de  2026)",
+    "url_slug": "diaria_periodicidad_diaria",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F5_Tasa_de_politica_monetaria%2F3_Serie_historica_diaria_periodicidad_diaria",
+    "info": "59"
+  },
+  {
+    "dashboard_id": 20202,
+    "menu_id": 202,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés de política monetaria",
+    "name": "Serie histórica según fecha de entrada en vigencia  (Serie disponible a partir del 6 de abril de 1995 hasta el 2 de mayo de 2025)",
+    "url_slug": "segun_fecha_de_entrada_en_vigencia",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F5_Tasa_de_politica_monetaria%2F4_Serie_historica_segun_fecha_de_entrada_en_vigencia",
+    "info": "Serie disponible a partir del 6 de abril de 1995 hasta el 2 de mayo de 2025"
+  },
+  {
+    "dashboard_id": 20201,
+    "menu_id": 202,
+    "menu_path": "Tasas de interés y sector financiero > Tasas de interés de política monetaria",
+    "name": "Serie histórica de las tasas de intervención de Operaciones de Mercado Abierto (OMA)  (Serie disponible a partir del 6 de abril de 1995 hasta el 2 de mayo de 2025)",
+    "url_slug": "oma_tasa_de_intervencion_subastas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F5_Tasa_de_politica_monetaria%2F1_OMA_Tasa_de_intervencion_subastas",
+    "info": "Serie disponible a partir del 6 de abril de 1995 hasta el 2 de mayo de 2025"
+  },
+  {
+    "dashboard_id": 2030106,
+    "menu_id": 20301,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Agregados monetarios_M1, M2, M3 y base monetaria",
+    "name": "Efectivo, Base monetaria, M3 y sus componentes - Mensual  (Información Semanal disponible desde 09 de enero  de  1982 hasta 26 de junio  de  2026)",
+    "url_slug": "agregados_monetarios_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F6_Agregados_monetarios_y_crediticios%2F2_Monetarios%2F1_Agregados_monetarios_mensual",
+    "info": "191"
+  },
+  {
+    "dashboard_id": 2030105,
+    "menu_id": 20301,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Agregados monetarios_M1, M2, M3 y base monetaria",
+    "name": "Efectivo, Base monetaria, M3 y sus componentes - Semanal  (Información Semanal disponible desde 09 de enero  de  1982 hasta 26 de junio  de  2026)",
+    "url_slug": "agregados_monetarios_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F6_Agregados_monetarios_y_crediticios%2F2_Monetarios%2F2_Agregados_monetarios_semanal",
+    "info": "189"
+  },
+  {
+    "dashboard_id": 2030104,
+    "menu_id": 20301,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Agregados monetarios_M1, M2, M3 y base monetaria",
+    "name": "Origen de la base monetaria - Saldos - Mensual (disponible desde enero de 1980) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/agregados_monetarios/base_moneta_agre_mon.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 2030103,
+    "menu_id": 20301,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Agregados monetarios_M1, M2, M3 y base monetaria",
+    "name": "Fuentes de la base monetaria - Flujos - Mensual (disponible desde enero de 2005) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/agregados_monetarios/fuentes_base_monetaria_agre_mon.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 2030102,
+    "menu_id": 20301,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Agregados monetarios_M1, M2, M3 y base monetaria",
+    "name": "M3 público y privado - Mensual (disponible desde enero de 2000 a abril 2022) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/agregados_monetarios/m3_total_publico_privado_mensual_agre_mon.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 2030101,
+    "menu_id": 20301,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Agregados monetarios_M1, M2, M3 y base monetaria",
+    "name": "M3 público y privado serie empalmada - Mensual (disponible desde diciembre de 2015) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/agregados_monetarios/m3_total_publico_privado_serie_ajustada_mensual_agre_mon.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 2030202,
+    "menu_id": 20302,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Cartera",
+    "name": "Cartera bruta por tipo y cartera neta total - Semanal  (Información Mensual disponible desde mayo de 2002 hasta junio de 2026)",
+    "url_slug": "agregados_crediticios_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F6_Agregados_monetarios_y_crediticios%2F1_Crediticios%2F2_Agregados_crediticios_semanal",
+    "info": "363"
+  },
+  {
+    "dashboard_id": 2030201,
+    "menu_id": 20302,
+    "menu_path": "Tasas de interés y sector financiero > Agregados monetarios y crediticios > Cartera",
+    "name": "Cartera bruta por tipo y cartera neta total - Mensual  (Información Mensual disponible desde mayo de 2002 hasta junio de 2026)",
+    "url_slug": "agregados_crediticios_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F6_Agregados_monetarios_y_crediticios%2F1_Crediticios%2F1_Agregados_crediticios_mensual",
+    "info": "363"
+  },
+  {
+    "dashboard_id": 204025,
+    "menu_id": 20402,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Sector financiero",
+    "name": "Datos - Sectorización Sistema Financiero Depositario - Manual FMI 2016 (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/sectorizacion_monetaria_y_credito/sistema_financiero_fmi_sectorizacion.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 204024,
+    "menu_id": 20402,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Sector financiero",
+    "name": "Guía del usuario Sectorización del Sistema Financiero Depositario – Manual FMI 2016 (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/sectorizacion_monetaria_y_credito/guia_usuario_sectorizacion_sf.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 204023,
+    "menu_id": 20402,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Sector financiero",
+    "name": "Panoramas  (Información Mensual disponible desde enero de 1993 hasta mayo de 2024)",
+    "url_slug": "sectorizacion_monetaria_panoramas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F7_Sectorizacion_monetaria_y_de_credito%2F2_Panoramas_sectorizacion",
+    "info": "16696"
+  },
+  {
+    "dashboard_id": 204022,
+    "menu_id": 20402,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Sector financiero",
+    "name": "Datos - Sectorización Sistema Financiero Depositario – Manual FMI 2000  (Información Mensual disponible desde enero de 1993 hasta julio de 2024)",
+    "url_slug": "sectorizacion_monetaria_de_sector_financiero",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F7_Sectorizacion_monetaria_y_de_credito%2F3_Sectorizacion_monetaria_de_sector_financiero",
+    "info": "Información Mensual disponible desde enero de 1993 hasta julio de 2024"
+  },
+  {
+    "dashboard_id": 204021,
+    "menu_id": 20402,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Sector financiero",
+    "name": "Metodología Manual FMI 2000 (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/sectorizacion_monetaria_y_credito/sectorizacion_monetaria_economica.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 204034,
+    "menu_id": 20403,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Banco de la República",
+    "name": "Datos - Sectorización Banco de la República - Manual FMI 2016 (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/sectorizacion_monetaria_y_credito/banco_republica_fmi_sectorizacion.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 204033,
+    "menu_id": 20403,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Banco de la República",
+    "name": "Guía del usuario Sectorización del Banco de la República – Manual FMI 2016 (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/sectorizacion_monetaria_y_credito/guia_usuario_sectorizacion_br.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 204032,
+    "menu_id": 20403,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Banco de la República",
+    "name": "Datos - Sectorización Banco de la República – Manual FMI 2000  (Información Mensual disponible desde enero de 1993 hasta mayo de 2024)",
+    "url_slug": "sectorizacion_monetaria_del_banco_de_la_republica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F7_Sectorizacion_monetaria_y_de_credito%2F4_Sectorizacion_monetaria_del_Banco_de_la_Republica",
+    "info": "16693"
+  },
+  {
+    "dashboard_id": 204031,
+    "menu_id": 20403,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Banco de la República",
+    "name": "Metodología Manual FMI 2000 (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/tasas_de_interes/sectorizacion_monetaria_y_credito/sectorizacion_monetaria_economica.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 204030,
+    "menu_id": 20403,
+    "menu_path": "Tasas de interés y sector financiero > Sectorización monetaria y de crédito > Banco de la República",
+    "name": "Resumen sectorizado Banco de la República - Manual FMI 2000  (Información disponible desde 31 de diciembre de 1998 hasta 31 de mayo de 2024)",
+    "url_slug": "banco_de_la_republica_resumen_sectorizado",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F7_Sectorizacion_monetaria_y_de_credito%2F1_Banco_de_la_Republica_resumen_sectorizado",
+    "info": "Información disponible desde 31 de diciembre de 1998 hasta 31 de mayo de 2024"
+  },
+  {
+    "dashboard_id": 20503,
+    "menu_id": 205,
+    "menu_path": "Tasas de interés y sector financiero > Encaje",
+    "name": "Encuesta de la posición de encaje y de los pasivos sujetos a encaje (EPE y PSE)",
+    "url_slug": "encuesta_de_la_posicion_de_encaje",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F8_Encaje%2F1_Encuesta_de_la_posicion_de_encaje_y_de_los_pasivos_sujetos_a_encaje",
+    "info": ""
+  },
+  {
+    "dashboard_id": 20502,
+    "menu_id": 205,
+    "menu_path": "Tasas de interés y sector financiero > Encaje",
+    "name": "Histórico de la posición de encaje y de los pasivos sujetos a encaje (HPE y PSE)  (Información Diaria disponible desde 13 de diciembre  de  2000 hasta 26 de mayo  de  2026)",
+    "url_slug": "historico_de_la_posicion_de_encaje",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F8_Encaje%2F2_Historico_de_la_posicion_de_encaje_y_de_los_pasivos_sujetos_a_encaje",
+    "info": "16590"
+  },
+  {
+    "dashboard_id": 20501,
+    "menu_id": 205,
+    "menu_path": "Tasas de interés y sector financiero > Encaje",
+    "name": "Coeficientes de encaje  (Información disponible desde1993 hasta 2024)",
+    "url_slug": "coeficientes_de_encaje",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F8_Encaje%2F3_Coeficientes_de_encaje",
+    "info": "Información disponible desde1993 hasta 2024"
+  },
+  {
+    "dashboard_id": 20603,
+    "menu_id": 206,
+    "menu_path": "Tasas de interés y sector financiero > Índices del mercado accionario",
+    "name": "Índices de mercado bursátil colombiano - COLCAP  (Información Diaria disponible desde 15 de enero  de  2008 hasta 10 de julio  de  2026)",
+    "url_slug": "indices_de_mercado_bursatil_colombiano",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F9_Mercado_bursatil%2F1_Indices_de_mercado_bursatil_colombiano",
+    "info": "6"
+  },
+  {
+    "dashboard_id": 20601,
+    "menu_id": 206,
+    "menu_path": "Tasas de interés y sector financiero > Índices del mercado accionario",
+    "name": "Índices de mercado bursátil colombiano por sector  (Información Diaria disponible desde 15 de enero  de  2008 hasta 10 de julio  de  2026)",
+    "url_slug": "indices_de_mercado_bursatil_colombiano_por_sector",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F9_Mercado_bursatil%2F2_Indices_de_mercado_bursatil_colombiano_por_sector",
+    "info": "6"
+  },
+  {
+    "dashboard_id": 30101,
+    "menu_id": 301,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Convocatoria de subastas del Banco de la República",
+    "name": "Convocatoria de subastas para el día (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://www.banrep.gov.co/sites/default/files/paginas/convocatorias.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 30201,
+    "menu_id": 302,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Código Global de Conducta del Mercado Cambiario (CGCMC)",
+    "name": "Código Global de Conducta (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://www.banrep.gov.co/es/estadisticas/operaciones-mercados-reservas-internacionales/codigo-global-conducta-mercado-cambiario",
+    "info": ""
+  },
+  {
+    "dashboard_id": 30301,
+    "menu_id": 303,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Reservas internacionales",
+    "name": "Banco de la República  (Información Mensual disponible desde enero de 1960 hasta junio de 2026)",
+    "url_slug": "reservas_internacionales_del_banco_de_la_republica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F1_Reservas_Internacionales%2F1_Reservas_internacionales_del_Banco_de_la_Republica",
+    "info": "15051"
+  },
+  {
+    "dashboard_id": 3040101,
+    "menu_id": 30401,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Intervención diaria en el mercado cambiario",
+    "name": "Serie histórica  (Información disponible desde el 1 de diciembre de 1999 hasta el 4 de octubre de 2024)",
+    "url_slug": "intervencion_diaria_en_el_mercado_cambiario",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F4_Intervencion_en_el_Mercado_Cambiario%2F1_Intervencion_diaria_en_el_mercado_cambiario",
+    "info": "Información disponible desde el 1 de diciembre de 1999 hasta el 4 de octubre de 2024"
+  },
+  {
+    "dashboard_id": 3040202,
+    "menu_id": 30402,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Operaciones Forward (NDF)",
+    "name": "Serie histórica  (Información Diaria disponible desde 13 de marzo  de  2020 hasta 03 de febrero  de  2021)",
+    "url_slug": "subasta_de_venta_de_dolares_a_traves_de_ndf_historica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F1_NDF%2F2_Subasta_de_venta_de_dolares_de_contado_a_traves_de_NDF_Serie_historica",
+    "info": "16656"
+  },
+  {
+    "dashboard_id": 3040201,
+    "menu_id": 30402,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Operaciones Forward (NDF)",
+    "name": "Para una fecha dada  (Información Diaria disponible desde 13 de marzo  de  2020 hasta 03 de febrero  de  2021)",
+    "url_slug": "subasta_de_venta_de_dolares_a_traves_de_ndf",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F1_NDF%2F1_Subasta_de_venta_de_dolares_de_contado_a_traves_de_NDF",
+    "info": "16656"
+  },
+  {
+    "dashboard_id": 3040302,
+    "menu_id": 30403,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Operaciones FX Swaps",
+    "name": "Serie histórica  (Información Diaria disponible desde 19 de marzo  de  2020 hasta 30 de junio  de  2020)",
+    "url_slug": "subasta_de_venta_de_dolares_a_traves_de_fx_swaps_historica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F2_FX_Swaps%2F2_Subasta_de_venta_de_dolares_de_contado_a_traves_de_FX_Swaps_Serie_historica",
+    "info": "16664"
+  },
+  {
+    "dashboard_id": 3040301,
+    "menu_id": 30403,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Operaciones FX Swaps",
+    "name": "Por día  (Información Diaria disponible desde 19 de marzo  de  2020 hasta 30 de junio  de  2020)",
+    "url_slug": "subasta_de_venta_de_dolares_a_traves_de_fx_swaps",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F2_FX_Swaps%2F1_Subasta_de_venta_de_dolares_de_contado_a_traves_de_FX_Swaps",
+    "info": "16664"
+  },
+  {
+    "dashboard_id": 3040402,
+    "menu_id": 30404,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subasta de compra directa de dólares",
+    "name": "Serie histórica  (Información Diaria disponible desde 24 de junio  de  2008 hasta 10 de diciembre  de  2014)",
+    "url_slug": "subasta_de_compra_de_dolares_historica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F5_Compra_directa_de_dolares%2F2_Subasta_de_compra_de_dolares_Serie_historica",
+    "info": "16684"
+  },
+  {
+    "dashboard_id": 3040401,
+    "menu_id": 30404,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subasta de compra directa de dólares",
+    "name": "Último dato publicado  (Información Diaria disponible desde 24 de junio  de  2008 hasta 10 de diciembre  de  2014)",
+    "url_slug": "subasta_de_compra_de_dolares",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F5_Compra_directa_de_dolares%2F1_Subasta_de_compra_de_dolares",
+    "info": "16684"
+  },
+  {
+    "dashboard_id": 304050102,
+    "menu_id": 3040501,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subastas de opciones > Opciones Put",
+    "name": "Put para control de volatilidad  (Información Diaria disponible desde 17 de diciembre  de  2004 hasta 22 de julio  de  2009)",
+    "url_slug": "put_para_control_de_volatilidad",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F3_Subastas_de_opciones%2F4_Put_para_control_de_volatilidad_Para_una_fecha_dada",
+    "info": "16672"
+  },
+  {
+    "dashboard_id": 304050101,
+    "menu_id": 3040501,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subastas de opciones > Opciones Put",
+    "name": "Put para acumulación de reservas  (Información Diaria disponible desde 30 de noviembre  de  1999 hasta 01 de octubre  de  2024)",
+    "url_slug": "put_para_acumulacion_de_reservas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F3_Subastas_de_opciones%2F3_Put_para_acumulacion_de_reservas_Para_una_fecha_dada",
+    "info": "16670"
+  },
+  {
+    "dashboard_id": 304050202,
+    "menu_id": 3040502,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subastas de opciones > Opciones Call",
+    "name": "Call para control de volatilidad  (Información Diaria disponible desde 29 de julio  de  2002 hasta 12 de febrero  de  2009)",
+    "url_slug": "call_para_control_de_volatilidad",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F3_Subastas_de_opciones%2F2_Call_para_control_de_volatilidad_Para_una_fecha_dada",
+    "info": "16682"
+  },
+  {
+    "dashboard_id": 304050201,
+    "menu_id": 3040502,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subastas de opciones > Opciones Call",
+    "name": "Call para desacumulación de reservas  (Información Diaria disponible desde 28 de febrero  de  2003 hasta 20 de mayo  de  2016)",
+    "url_slug": "call_para_desacumulacion_de_reservas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F3_Subastas_de_opciones%2F1_Call_para_desacumulacion_de_reservas_Para_una_fecha_dada",
+    "info": "16678"
+  },
+  {
+    "dashboard_id": 304050301,
+    "menu_id": 3040503,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado cambiario > Subastas de opciones > Resumen",
+    "name": "Opciones put/opciones call  (Información disponible desde el 29 de julio de 2002)",
+    "url_slug": "subasta_de_opciones_put_call",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F3_Operaciones_en_el_Mercado_Cambiario%2F3_Subastas_de_opciones%2F5_Serie_historica_resumen",
+    "info": "Información disponible desde el 29 de julio de 2002"
+  },
+  {
+    "dashboard_id": 3050102,
+    "menu_id": 30501,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Repos reversa",
+    "name": "Por tipo de entidad y plazo  (Serie no vigente desde enero de 2002 hasta diciembre de 2004)",
+    "url_slug": "repos_reversa_por_tipo_de_entidad_y_plazo",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F7_Repos_reversa_por_tipo_de_entidad_y_plazo",
+    "info": "Serie no vigente desde enero de 2002 hasta diciembre de 2004"
+  },
+  {
+    "dashboard_id": 3050101,
+    "menu_id": 30501,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Repos reversa",
+    "name": "Serie histórica  (Serie no vigente desde enero de 2002 hasta diciembre de 2004)",
+    "url_slug": "repos_reversa",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F8_Repos_reversa_serie_historica",
+    "info": "Serie no vigente desde enero de 2002 hasta diciembre de 2004"
+  },
+  {
+    "dashboard_id": 305020104,
+    "menu_id": 3050201,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > OMA de expansión transitoria > Aprobación de operaciones transitorias",
+    "name": "Expansión  (Información disponible desde el 3 de enero de 2000)",
+    "url_slug": "oma_de_expansion_transitoria_aprobacion_de_operaciones",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F4_OMA_de_expansion_transitoria_aprobacion_de_operaciones_transitorias_de_expansion",
+    "info": "Información disponible desde el 3 de enero de 2000"
+  },
+  {
+    "dashboard_id": 305020103,
+    "menu_id": 3050201,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > OMA de expansión transitoria > Aprobación de operaciones transitorias",
+    "name": "Distribución de las ofertas presentadas - expansión  (Información disponible desde el 3 de enero de 2000)",
+    "url_slug": "oma_de_expansion_transitoria_por_plazos_y_entidad",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F5_OMA_de_expansion_transitoria_por_plazos_y_entidad",
+    "info": "Información disponible desde el 3 de enero de 2000"
+  },
+  {
+    "dashboard_id": 3050302,
+    "menu_id": 30503,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Depósitos remunerados de contracción",
+    "name": "Contracción  (Información disponible desde el 2 de abril de 2007)",
+    "url_slug": "depositos_remunerados_de_contraccion",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F2_Depositos_remunerados_de_contraccion_serie_historica",
+    "info": "Información disponible desde el 2 de abril de 2007"
+  },
+  {
+    "dashboard_id": 3050301,
+    "menu_id": 30503,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Depósitos remunerados de contracción",
+    "name": "Distribución de las ofertas presentadas – contracción  (Información disponible desde el 2 de abril de 2007)",
+    "url_slug": "depositos_remunerados_de_contraccion_por_plazos_y_entidad",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F1_Depositos_remunerados_de_contraccion_por_plazos_y_entidad",
+    "info": "Información disponible desde el 2 de abril de 2007"
+  },
+  {
+    "dashboard_id": 3050401,
+    "menu_id": 30504,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > OMA de expansión definitiva - Compra de deuda privada",
+    "name": "Serie histórica (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/oma_expansion_definitiva/historico-subastas-definitivas.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050504,
+    "menu_id": 30505,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Aprobación de REPOS de contracción y expansión",
+    "name": "Serie histórica (Desde 2006 hasta 2018) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/aprobacion_repos_contraccion_expansion/omas.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050503,
+    "menu_id": 30505,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Aprobación de REPOS de contracción y expansión",
+    "name": "Serie histórica (Desde 2004 hasta 2005) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/aprobacion_repos_contraccion_expansion/omas2005.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050502,
+    "menu_id": 30505,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Aprobación de REPOS de contracción y expansión",
+    "name": "Serie histórica (Desde 2002 hasta 2003) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/aprobacion_repos_contraccion_expansion/omas2003.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050501,
+    "menu_id": 30505,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Aprobación de REPOS de contracción y expansión",
+    "name": "Serie histórica (Desde 1998 hasta 2001) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/aprobacion_repos_contraccion_expansion/omas1998.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050602,
+    "menu_id": 30506,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Subastas de compra de TES por parte del Banco de la República (expansión definitiva)",
+    "name": "Serie histórica (Desde 2002 hasta 2004) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/subastas_compra_tes/seriecompras.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050601,
+    "menu_id": 30506,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Subastas de compra de TES por parte del Banco de la República (expansión definitiva)",
+    "name": "Serie histórica (Desde 1998 hasta 2001) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/operaciones_del_banco_y_reservas_internacionales/subastas_compra_tes/seriecompras98.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 3050701,
+    "menu_id": 30507,
+    "menu_path": "Operaciones del Banco en los mercados y reservas internacionales > Operaciones en el mercado monetario OMA > Saldos de OMA de contracción y expansión monetaria diaria",
+    "name": "Serie histórica  (Serie disponible a partir del 2 de enero de 1998)",
+    "url_slug": "saldos_oma",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F3_Operaciones_del_Banco_en_los_Mercados_y_Reservas%2F2_Operaciones_en_el_Mercado_Monetario_OMA%2F9_Saldos_OMA_Serie_historica",
+    "info": "Serie disponible a partir del 2 de enero de 1998"
+  },
+  {
+    "dashboard_id": 4010111,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Serie histórica  (Información Diaria disponible desde 27 de noviembre  de  1991 hasta 14 de julio  de  2026)",
+    "url_slug": "tasa_representativa_del_mercado_trm",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F4_Serie_historica_TRM",
+    "info": "1"
+  },
+  {
+    "dashboard_id": 4010110,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Serie histórica mensual promedio y fin de mes  (Información Diaria disponible desde 27 de noviembre  de  1991 hasta 14 de julio  de  2026)",
+    "url_slug": "trm_mensual_promedio_fin",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F5_Serie_historica_TRM_mensual_promedio_fin",
+    "info": "1"
+  },
+  {
+    "dashboard_id": 4010109,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Serie histórica anual promedio y fin de año  (Información Diaria disponible desde 27 de noviembre  de  1991 hasta 14 de julio  de  2026)",
+    "url_slug": "promedio_anual_y_fin_de_anio_tasa_representativa_mercado_trm",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F2_Promedio_anual_y_fin_de_año_Tasa_Representativa_Mercado_(TRM)",
+    "info": "1"
+  },
+  {
+    "dashboard_id": 4010108,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Promedios ponderados de compra y venta  (Información disponible desde 3 de enero de 2000 hasta 31 de octubre de 2016)",
+    "url_slug": "promedios_ponderados_de_compra_y_venta_trm",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F3_Promedios_ponderados_de_compra_y_venta_Tasa_Representativa_Mercado_(TRM)",
+    "info": "Información disponible desde 3 de enero de 2000 hasta 31 de octubre de 2016"
+  },
+  {
+    "dashboard_id": 4010107,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Certificado de cambio  (Información disponible desde 22 de marzo de 1967 hasta 23 de enero de 1995)",
+    "url_slug": "certificado_de_cambio",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F1_Certificado_de_cambio",
+    "info": "Información disponible desde 22 de marzo de 1967 hasta 23 de enero de 1995"
+  },
+  {
+    "dashboard_id": 4010106,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Promedio móvil 20 días  (Información disponible desde 24 de octubre de 2001 hasta 3 de febrero de 2012)",
+    "url_slug": "promedio_movil_20_dias",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F7_Promedio_movil_20_dias",
+    "info": "Información disponible desde 24 de octubre de 2001 hasta 3 de febrero de 2012"
+  },
+  {
+    "dashboard_id": 4010105,
+    "menu_id": 40101,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasa de cambio del peso colombiano > Tasa de cambio Representativa del Mercado (TRM)",
+    "name": "Promedio móvil 10 días  (Información disponible de octubre 2011)",
+    "url_slug": "promedio_movil_10_dias",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F1_Tasa_de_Cambio_USD_COP%2F6_Promedio_movil_10_dias",
+    "info": "Información disponible de octubre 2011"
+  },
+  {
+    "dashboard_id": 4024,
+    "menu_id": 402,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasas de cambio monedas de reserva",
+    "name": "Tasas monedas de reserva  (Serie disponible desde marzo de 1967)",
+    "url_slug": "tasas_de_cambio_paises_del_mundo_monedas_de_reserva",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F2_Tasas_de_cambio_otros_paises%2F1_Tasas_de_cambio_paises_del_mundo_Monedas_de_reserva",
+    "info": "Serie disponible desde marzo de 1967"
+  },
+  {
+    "dashboard_id": 4021,
+    "menu_id": 402,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasas de cambio monedas de reserva",
+    "name": "Derechos especiales de giro (DEG)  (Serie disponible desde mayo de 2010)",
+    "url_slug": "derechos_especiales_de_giro",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F4_Derechos_Especiales_de_Giro_(DEG)%2F1_Derechos_especiales_de_Giro_(DEG)",
+    "info": "Serie disponible desde mayo de 2010"
+  },
+  {
+    "dashboard_id": 4022,
+    "menu_id": 418,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasas de cambio monedas disponibles",
+    "name": "Otras monedas  (Serie disponible desde marzo de 1967)",
+    "url_slug": "tasas_de_cambio_paises_del_mundo_todas_las_monedas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F2_Tasas_de_cambio_otros_paises%2F2_Tasas_de_cambio_paises_del_mundo_Todas_las_monedas",
+    "info": "Serie disponible desde marzo de 1967"
+  },
+  {
+    "dashboard_id": 4023,
+    "menu_id": 419,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Tasas de cambio países vecinos",
+    "name": "Tasas de cambio de países vecinos  (Serie disponible desde enero de 1998)",
+    "url_slug": "tasas_de_cambio_paises_vecinos",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F2_Tasas_de_cambio_otros_paises%2F4_Tasas_de_cambio_Paises_vecinos",
+    "info": "Serie disponible desde enero de 1998"
+  },
+  {
+    "dashboard_id": 42001,
+    "menu_id": 420,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Banda Cambiaria",
+    "name": "Serie histórica  (Serie no vigente desde 24 de enero de 1994 hasta 24 de septiembre de 1999)",
+    "url_slug": "banda_cambiaria",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F3_Banda_cambiaria%2F1_Banda_cambiaria",
+    "info": "Serie no vigente desde 24 de enero de 1994 hasta 24 de septiembre de 1999"
+  },
+  {
+    "dashboard_id": 42101,
+    "menu_id": 421,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Tasas de cambio > Mercado interbancario de divisas",
+    "name": "Serie histórica  (Serie disponible desde enero de 2002)",
+    "url_slug": "mercado_interbancario_de_divisas",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F1_Tasas_de_cambio%2F1_Tasa_de_cambio_del_peso_colombiano_por_USD(TRM)%2F2_Mercado_Interbancario_de_Divisas%2F1_Mercado_interbancario_de_divisas",
+    "info": "Serie disponible desde enero de 2002"
+  },
+  {
+    "dashboard_id": 4046,
+    "menu_id": 404,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza cambiaria",
+    "name": "Resumen balanza cambiaria doméstica – datos semanales  (Serie disponible desde enero de 2019)",
+    "url_slug": "balanza_cambiaria_semanal",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F9_Balanza_cambiaria%2F3_Serie_historica_semanal",
+    "info": "Serie disponible desde enero de 2019"
+  },
+  {
+    "dashboard_id": 4045,
+    "menu_id": 404,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza cambiaria",
+    "name": "Resumen balanza cambiaria doméstica – datos mensuales  (Información Mensual disponible desde septiembre de 2001 hasta junio de 2026)",
+    "url_slug": "balanza_cambiaria_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F9_Balanza_cambiaria%2F1_Serie_historica_mensual_balanza_cambiaria",
+    "info": "16700"
+  },
+  {
+    "dashboard_id": 4044,
+    "menu_id": 404,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza cambiaria",
+    "name": "Cuentas de compensación - datos mensuales  (Información Mensual disponible desde septiembre de 2001 hasta junio de 2026)",
+    "url_slug": "cuentas_compensacion_mensual",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F9_Balanza_cambiaria%2F2_Serie_historica_mensual_cuentas_compensacion",
+    "info": "16700"
+  },
+  {
+    "dashboard_id": 40516,
+    "menu_id": 4051,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series recientes",
+    "name": "Resumen  (Información Trimestral disponible desde 31 de marzo  de  2000 hasta 31 de marzo  de  2026)",
+    "url_slug": "balanza_de_pagos_resumen",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F1_Balanza_de_pagos_Resumen",
+    "info": "15136"
+  },
+  {
+    "dashboard_id": 40515,
+    "menu_id": 4051,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series recientes",
+    "name": "Máximo nivel de detalle  (Información Trimestral disponible desde 31 de marzo  de  2000 hasta 31 de marzo  de  2026)",
+    "url_slug": "balanza_de_pagos_maximo_nivel_de_detalle",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F2_Balanza_de_pagos_Maximo_nivel_de_detalle",
+    "info": "15136"
+  },
+  {
+    "dashboard_id": 40514,
+    "menu_id": 4051,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series recientes",
+    "name": "Por tipo de cuenta  (Información Trimestral disponible desde 31 de marzo  de  2000 hasta 31 de marzo  de  2026)",
+    "url_slug": "balanza_de_pagos_por_tipo_de_cuenta",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F3_Balanza_de_pagos_Por_tipo_de_cuenta",
+    "info": "15136"
+  },
+  {
+    "dashboard_id": 40513,
+    "menu_id": 4051,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series recientes",
+    "name": "Por cuenta corriente o cuenta financiera  (Información Trimestral disponible desde 31 de marzo  de  2000 hasta 31 de marzo  de  2026)",
+    "url_slug": "balanza_de_pagos_por_cuenta_corriente_y_cuenta_financiera",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F4_Balanza_de_pagos_Por_cuenta_corriente_y_cuenta_financiera",
+    "info": "15136"
+  },
+  {
+    "dashboard_id": 40512,
+    "menu_id": 4051,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series recientes",
+    "name": "Anexos  (Información Trimestral disponible desde 31 de marzo  de  2000 hasta 31 de marzo  de  2026)",
+    "url_slug": "balanza_de_pagos_anexos",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F5_Balanza_de_pagos_anexos",
+    "info": "15136"
+  },
+  {
+    "dashboard_id": 40511,
+    "menu_id": 4051,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series recientes",
+    "name": "Serie desestacionalizada de la Cuenta Corriente (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/balanza_de_pagos/series_desestacionalizadas_componentes_cuenta_corriente_bop.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 405211,
+    "menu_id": 40521,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series históricas > Datos según manual de balanza de pagos, cuarta edición",
+    "name": "Información detallada anual  (Información disponible desde 1970 hasta 1993)",
+    "url_slug": "balanza_de_pagos_historico_anual_detallado_bpm4",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F1_Balanza_de_pagos_historico%2F2_Balanza_de_pagos_historico_anual_detallado_BPM4",
+    "info": "Información disponible desde 1970 hasta 1993"
+  },
+  {
+    "dashboard_id": 405224,
+    "menu_id": 40522,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series históricas > Datos según manual de balanza de pagos, quinta edición",
+    "name": "Información detallada anual  (Información disponible desde 1994 hasta 1998)",
+    "url_slug": "balanza_de_pagos_anual_historico_detallado_bpm5",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F1_Balanza_de_pagos_historico%2F1_Balanza_de_pagos_anual_historico_detallado_BPM5&hasTabs=true&idCanva=1",
+    "info": "Información disponible desde 1994 hasta 1998"
+  },
+  {
+    "dashboard_id": 405223,
+    "menu_id": 40522,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series históricas > Datos según manual de balanza de pagos, quinta edición",
+    "name": "Resumen anual  (Información disponible desde 1994 hasta 1999)",
+    "url_slug": "balanza_de_pagos_historico_resumen_anual_bpm5",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F1_Balanza_de_pagos_historico%2F3_Balanza_de_pagos_historico_resumen_anual_BPM5",
+    "info": "Información disponible desde 1994 hasta 1999"
+  },
+  {
+    "dashboard_id": 405222,
+    "menu_id": 40522,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series históricas > Datos según manual de balanza de pagos, quinta edición",
+    "name": "Información detallada trimestral  (Información disponible desde 1996 hasta 1999)",
+    "url_slug": "balanza_de_pagos_trimestral_historico_detallado_bpm5",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F1_Balanza_de_pagos_historico%2F5_Balanza_de_pagos_trimestral_historico_detallado_BPM5&hasTabs=true&idCanva=1",
+    "info": "Información disponible desde 1996 hasta 1999"
+  },
+  {
+    "dashboard_id": 405221,
+    "menu_id": 40522,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Balanza de pagos > Series históricas > Datos según manual de balanza de pagos, quinta edición",
+    "name": "Resumen trimestral  (Información disponible desde 1996 hasta 1999)",
+    "url_slug": "balanza_de_pagos_historico_resumen_trimestral_bpm5",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F4_Balanza_de_pagos%2F1_Balanza_de_pagos_historico%2F4_Balanza_de_pagos_historico_resumen_trimestral_BPM5",
+    "info": "Información disponible desde 1996 hasta 1999"
+  },
+  {
+    "dashboard_id": 40713,
+    "menu_id": 4071,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Boletin de deuda externa",
+    "name": "Cuadros preconstruidos (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/deuda_externa/boletin_deuda_externa.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 40712,
+    "menu_id": 4071,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Boletin de deuda externa",
+    "name": "Microdatos (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/deuda_externa/microdato_boletin_deuda_externa_colombia.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 40711,
+    "menu_id": 4071,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Boletin de deuda externa",
+    "name": "Informe (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/deuda_externa/boletin_deuda_externa.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 407211,
+    "menu_id": 40721,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Datos descontinuados > Mensual",
+    "name": "Serie histórica  (Serie disponible desde enero de 2001 hasta septiembre de 2025)",
+    "url_slug": "dashboard_deuda_externa_mensual",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/4_Sector_Externo_tasas_de_cambio_y_derivados/2_Sector_Externo/11_Deuda_externa/2_Dashboard_Deuda_Externa_Mensual&hasTabs=true&idCanva=1",
+    "info": "Serie disponible desde enero de 2001 hasta septiembre de 2025"
+  },
+  {
+    "dashboard_id": 407210,
+    "menu_id": 40721,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Datos descontinuados > Mensual",
+    "name": "Boletín de deuda externa - mensual (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/deuda_externa/bdeudax_m.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 407221,
+    "menu_id": 40722,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Datos descontinuados > Trimestral",
+    "name": "Serie histórica  (Serie disponible desde enero de 2001 hasta septiembre de 2025)",
+    "url_slug": "dashboard_deuda_externa_trimestral",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/4_Sector_Externo_tasas_de_cambio_y_derivados/2_Sector_Externo/11_Deuda_externa/3_Dashboard_Deuda_Externa_Trimestral&hasTabs=true&idCanva=1",
+    "info": "Serie disponible desde enero de 2001 hasta septiembre de 2025"
+  },
+  {
+    "dashboard_id": 407220,
+    "menu_id": 40722,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Datos descontinuados > Trimestral",
+    "name": "Boletín de deuda externa - trimestral (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/deuda_externa/bdeudax_t.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 407231,
+    "menu_id": 40723,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Deuda externa (pública y privada) > Datos descontinuados > Anual",
+    "name": "Serie histórica  (Serie disponible desde enero de 1970 hasta septiembre de 2025)",
+    "url_slug": "dashboard_deuda_externa_anual",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/4_Sector_Externo_tasas_de_cambio_y_derivados/2_Sector_Externo/11_Deuda_externa/1_Dashboard_Deuda_Externa_Anual&hasTabs=true&idCanva=1",
+    "info": "Serie disponible desde enero de 1970 hasta septiembre de 2025"
+  },
+  {
+    "dashboard_id": 40804,
+    "menu_id": 408,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Índice de la tasa de cambio real (ITCR)",
+    "name": "Serie histórica  (Información Mensual disponible desde diciembre de 1986 hasta mayo de 2026)",
+    "url_slug": "serie_historica_indice_de_la_tasa_de_cambio_real",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F1_Indice_de_la_tasa_de_cambio_real_(ITCR)%2F3_Serie_historica-Indice_de_la_tasa_de_cambio_real_(ITCR)",
+    "info": "235"
+  },
+  {
+    "dashboard_id": 40803,
+    "menu_id": 408,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Índice de la tasa de cambio real (ITCR)",
+    "name": "Índices bilaterales  (Información Mensual disponible desde diciembre de 1986 hasta mayo de 2026)",
+    "url_slug": "bilaterales_indice_de_la_tasa_de_cambio_real",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F1_Indice_de_la_tasa_de_cambio_real_(ITCR)%2F1_Bilaterales-Indice_de_la_tasa_de_cambio_real_(ITCR)",
+    "info": "235"
+  },
+  {
+    "dashboard_id": 40802,
+    "menu_id": 408,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Índice de la tasa de cambio real (ITCR)",
+    "name": "Ponderaciones de países según comercio no tradicional  (Información Mensual disponible desde diciembre de 1986 hasta mayo de 2026)",
+    "url_slug": "ponderaciones_indice_de_la_tasa_de_cambio_real",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F1_Indice_de_la_tasa_de_cambio_real_(ITCR)%2F2_Ponderaciones-Indice_de_la_tasa_de_cambio_real_(ITCR)",
+    "info": "235"
+  },
+  {
+    "dashboard_id": 40801,
+    "menu_id": 408,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Índice de la tasa de cambio real (ITCR)",
+    "name": "Índice de precios y tasa de cambio nominal externos (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/indice_tasa_cambio_real_itcr/indices_externos_u.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 40902,
+    "menu_id": 409,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Índice de términos de intercambio de bienes",
+    "name": "Según índices de precios del productor  (Información Mensual disponible desde enero de 1980 hasta junio de 2026)",
+    "url_slug": "indice_de_terminos_de_intercambio_ipp",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F2_Indice_de_terminos_de_intercambio_de_bienes%2F1_segun_indices_de_precios_del_productor_IPP",
+    "info": "17510"
+  },
+  {
+    "dashboard_id": 40901,
+    "menu_id": 409,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Índice de términos de intercambio de bienes",
+    "name": "Según índices encadenados de precios de exportación e importación  (Información Mensual disponible desde enero de 1995 hasta abril de 2026)",
+    "url_slug": "indice_de_terminos_de_intercambio_exportacion_e_importacion",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F2_Indice_de_terminos_de_intercambio_de_bienes%2F2_Segun_indices_encadenados_de_precios_de_exportacion_e_importacion",
+    "info": "15360"
+  },
+  {
+    "dashboard_id": 410114,
+    "menu_id": 41011,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión extranjera directa en Colombia (IED)",
+    "name": "Por actividad económica  (Información disponible desde 1996)",
+    "url_slug": "ied_por_actividad_economica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIED%2F2_Inversion_Extranjera_Directa_en_Colombia_(IED)_por_actividad_economica&hasTabs=true&idCanva=0",
+    "info": "Información disponible desde 1996"
+  },
+  {
+    "dashboard_id": 410113,
+    "menu_id": 41011,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión extranjera directa en Colombia (IED)",
+    "name": "Por país de origen  (Información disponible desde 1994)",
+    "url_slug": "ied_por_pais_origen",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIED%2F3_Inversion_Extranjera_Directa_en_Colombia_(IED)_por_pais_origen&hasTabs=true&idCanva=0",
+    "info": "Información disponible desde 1994"
+  },
+  {
+    "dashboard_id": 410112,
+    "menu_id": 41011,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión extranjera directa en Colombia (IED)",
+    "name": "Flujos y rentas desagregados por instrumento financiero  (Información disponible desde 2000)",
+    "url_slug": "flujos_y_rentas_ied_desagregados_por_instrumento_financiero",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIED%2F1_Flujos_y_rentas_de_la_Inversion_Extranjera_Directa_en_Colombia_(IED)_desagregados_por_instrumento_financiero&hasTabs=true&idCanva=1",
+    "info": "Información disponible desde 2000"
+  },
+  {
+    "dashboard_id": 410111,
+    "menu_id": 41011,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión extranjera directa en Colombia (IED)",
+    "name": "Saldos desagregados por instrumento financiero  (Información disponible desde 2000)",
+    "url_slug": "saldos_ied_desagregados_por_instrumento_financiero",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIED%2F4_Saldos_de_la_Inversion_Extranjera_Directa_en_Colombia_(IED)_desagregados_por_instrumento_financiero",
+    "info": "Información disponible desde 2000"
+  },
+  {
+    "dashboard_id": 410124,
+    "menu_id": 41012,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión directa de Colombia en el exterior (IDCE)",
+    "name": "Por actividad económica  (Información disponible desde 1996)",
+    "url_slug": "idce_por_actividad_economica",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIDCE%2F2_Inversion_Directa_de_Colombia_en_el_Exterior_(IDCE)_por_actividad_economica&hasTabs=true&idCanva=1",
+    "info": "Información disponible desde 1996"
+  },
+  {
+    "dashboard_id": 410123,
+    "menu_id": 41012,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión directa de Colombia en el exterior (IDCE)",
+    "name": "Por país destino  (Información disponible desde 1994)",
+    "url_slug": "idce_por_pais_destino",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIDCE%2F3_Inversion_Directa_de_Colombia_en_el_Exterior_(IDCE)_por_pais_destino&hasTabs=true&idCanva=1",
+    "info": "Información disponible desde 1994"
+  },
+  {
+    "dashboard_id": 410122,
+    "menu_id": 41012,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión directa de Colombia en el exterior (IDCE)",
+    "name": "Flujos y rentas desagregados por instrumento financiero  (Información disponible desde 2000)",
+    "url_slug": "flujos_y_rentas_idce_por_instrumento_financiero",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIDCE%2F1_Flujos_y_rentas_de_la_Inversion_Directa_de_Colombia_en_el_Exterior_(IDCE)_desagregados_por_instrumento_financiero&hasTabs=true&idCanva=1",
+    "info": "Información disponible desde 2000"
+  },
+  {
+    "dashboard_id": 410121,
+    "menu_id": 41012,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Inversión directa de Colombia en el exterior (IDCE)",
+    "name": "Saldos desagregados por instrumento financiero  (Información disponible desde 2000)",
+    "url_slug": "saldos_idce_desagregados_por_instrumento_financiero",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2FIDCE%2F4_Saldos_de_la_Inversion_Directa_de_Colombia_en_el_Exterior_(IDCE)_desagregados_por_instrumento_financiero",
+    "info": "Información disponible desde 2000"
+  },
+  {
+    "dashboard_id": 410130,
+    "menu_id": 41013,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Series vigentes > Nota de prensa",
+    "name": "Nota de prensa - Flujos de inversiones directas en la economía colombiana (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/inversion_directa/nota_de_prensa_inversion_directa.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 41022,
+    "menu_id": 4102,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Otras series",
+    "name": "Flujo anual total de inversión directa  (Series no vigentes desde 1970 hasta 1999)",
+    "url_slug": "flujo_anual_total_de_inversion_directa",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2F1_Flujo_anual_total_de_inversion_directa",
+    "info": "Series no vigentes desde 1970 hasta 1999"
+  },
+  {
+    "dashboard_id": 41021,
+    "menu_id": 4102,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Inversión directa > Otras series",
+    "name": "Renta de la inversión directa  (Series no vigentes desde 1994 hasta 1999)",
+    "url_slug": "renta_de_la_inversion_directa",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F6_Inversion_directa%2F2_Renta_de_la_inversion_directa",
+    "info": "Series no vigentes desde 1994 hasta 1999"
+  },
+  {
+    "dashboard_id": 41101,
+    "menu_id": 411,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Posición de inversión internacional",
+    "name": "Serie histórica  (Información Trimestral disponible desde 31 de marzo  de  2000 hasta 31 de marzo  de  2026)",
+    "url_slug": "posicion_de_inversion_internacional",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F10_Posicion_de_inversion_internacional%2F1_Posicion_de_Inversion_Internacional",
+    "info": "16600"
+  },
+  {
+    "dashboard_id": 41201,
+    "menu_id": 412,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Posición de liquidez internacional (PLI)",
+    "name": "Serie histórica  (Información Mensual disponible desde abril de 2000 hasta junio de 2026)",
+    "url_slug": "posicion_de_liquidez_internacional",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F8_Posicion_de_liquidez_internacional_(PLI)%2F1_Posicion_de_Liquidez_Internacional&hasTabs=true&idCanva=1",
+    "info": "16850"
+  },
+  {
+    "dashboard_id": 4130106,
+    "menu_id": 41301,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Ingresos",
+    "name": "Ingresos de remesas por país de origen y departamento receptor  (Datos trimestrales comprendidos entre el primer trimestre de 2005 y el segundo trimestre de 2025)",
+    "url_slug": "ingresos_de_remesas_pais_origen_y_departamento_receptor",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F7_Ingresos_de_remesas_pais_Origen_y_departamento_receptor",
+    "info": "Datos trimestrales comprendidos entre el primer trimestre de 2005 y el segundo trimestre de 2025"
+  },
+  {
+    "dashboard_id": 4130105,
+    "menu_id": 41301,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Ingresos",
+    "name": "Ingresos de remesas de trabajadores en Colombia  (Información Mensual disponible desde enero de 2000 hasta mayo de 2026)",
+    "url_slug": "ingresos_de_remesas_de_trabajadores_en_colombia",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F8_Serie_Historica_Ingresos_de_remesas_de_trabajadores_en_Colombia",
+    "info": "15363"
+  },
+  {
+    "dashboard_id": 4130104,
+    "menu_id": 41301,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Ingresos",
+    "name": "Ingresos de remesas país Origen  (Datos trimestrales comprendidos entre el primer trimestre de 2005 y el segundo trimestre de 2025)",
+    "url_slug": "ingresos_de_remesas_pais_origen",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F2_Ingresos_de_remesas_pais_Origen",
+    "info": "Datos trimestrales comprendidos entre el primer trimestre de 2005 y el segundo trimestre de 2025"
+  },
+  {
+    "dashboard_id": 4130103,
+    "menu_id": 41301,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Ingresos",
+    "name": "Distribución de los ingresos de remesas por departamentos  (Datos trimestrales comprendidos entre el primer trimestre de 2009 y el segundo trimestre de 2025)",
+    "url_slug": "distribucion_de_los_ingresos_de_remesas_por_departamentos",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F4_Distribucion_de_los_ingresos_de_remesas_por_departamentos",
+    "info": "Datos trimestrales comprendidos entre el primer trimestre de 2009 y el segundo trimestre de 2025"
+  },
+  {
+    "dashboard_id": 4130102,
+    "menu_id": 41301,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Ingresos",
+    "name": "Ingresos de remesas por modalidad de pago  (Datos anuales comprendidos entre 2008 a 2024)",
+    "url_slug": "ingresos_de_remesas_por_modalidad_de_pago",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F5_Ingresos_de_remesas_por_modalidad_de_pago",
+    "info": "Datos anuales comprendidos entre 2008 a 2024"
+  },
+  {
+    "dashboard_id": 4130101,
+    "menu_id": 41301,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Ingresos",
+    "name": "Remesas promedio según país de origen (Ingresos)  (Datos anuales comprendidos entre 2008 a 2024)",
+    "url_slug": "remesas_promedio_segun_pais_de_origen_ingresos",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F6_Remesas_promedio_segun_pais_de_origen_(Ingresos)",
+    "info": "Datos anuales comprendidos entre 2008 a 2024"
+  },
+  {
+    "dashboard_id": 4130202,
+    "menu_id": 41302,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Egresos",
+    "name": "Egresos de remesas de trabajadores en Colombia  (Información Trimestral disponible desde 31 de marzo  de  1996 hasta 31 de marzo  de  2026)",
+    "url_slug": "egresos_de_remesas_de_trabajadores_en_colombia",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F9_Serie_Historica_Egresos_de_remesas_de_trabajadores_en_Colombia",
+    "info": "17370"
+  },
+  {
+    "dashboard_id": 4130201,
+    "menu_id": 41302,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Remesas de trabajadores > Egresos",
+    "name": "Egresos de remesas país Destino  (Datos trimestrales comprendidos entre el primer trimestre de 2014 y el segundo trimestre de 2018)",
+    "url_slug": "egresos_de_remesas_pais_destino",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F5_Remesas%2F3_Egresos_de_remesas_pais_Destino",
+    "info": "Datos trimestrales comprendidos entre el primer trimestre de 2014 y el segundo trimestre de 2018"
+  },
+  {
+    "dashboard_id": 41405,
+    "menu_id": 414,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Saldos de Inversiones de portafolio en el Exterior (IPE)",
+    "name": "Resultado anual (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/saldos_inversiones_portafolio_exterior_ipe/ResultadoIPE.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 41404,
+    "menu_id": 414,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Saldos de Inversiones de portafolio en el Exterior (IPE)",
+    "name": "Guía metodológica (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/saldos_inversiones_portafolio_exterior_ipe/SCE_GT_IPE_Guia_Metodologica_V4.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 41403,
+    "menu_id": 414,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Saldos de Inversiones de portafolio en el Exterior (IPE)",
+    "name": "Ficha metodológica (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/saldos_inversiones_portafolio_exterior_ipe/SCE_GT_IPE_Ficha_Metodologica_V5.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 41402,
+    "menu_id": 414,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Saldos de Inversiones de portafolio en el Exterior (IPE)",
+    "name": "Manual de usuario (PDF)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/saldos_inversiones_portafolio_exterior_ipe/SCE_GT_IPE_Manual_del_Usuario_V2.pdf",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150105,
+    "menu_id": 41501,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Exportaciones",
+    "name": "Exportaciones (FOB) - principales productos no tradicionales (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/sec_ext_014_new.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150104,
+    "menu_id": 41501,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Exportaciones",
+    "name": "Principales exportaciones (FOB) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/sec_ext_013_new.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150103,
+    "menu_id": 41501,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Exportaciones",
+    "name": "Exportaciones totales (FOB) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/sec_ext_009_new.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150102,
+    "menu_id": 41501,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Exportaciones",
+    "name": "Resto de exportaciones según registros aduaneros y reintegros (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/C20B_comercial.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150101,
+    "menu_id": 41501,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Exportaciones",
+    "name": "Exportaciones por principales productos y resto de exportaciones - Corrido del año (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/C19B_comercial.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150204,
+    "menu_id": 41502,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Importaciones",
+    "name": "Importaciones según uso o destino económico (CIF) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/sec_ext_010.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150203,
+    "menu_id": 41502,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Importaciones",
+    "name": "Principales productos de importación (CIF) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/sec_ext_002.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150202,
+    "menu_id": 41502,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Importaciones",
+    "name": "Importaciones según clasificación CUODE (CIF) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/C22B_comercial.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4150201,
+    "menu_id": 41502,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Comercio exterior de bienes > Importaciones",
+    "name": "Importaciones según registros aduaneros (FOB) y giros cambiarios (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/comercio_exterior/C23B_comercial.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4171,
+    "menu_id": 417,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Flujo de inversión extranjera de cartera en el mercado local",
+    "name": "Serie histórica  (Serie disponible desde 2015)",
+    "url_slug": "flujo_inversion_extranjera_de_cartera_en_el_mercado_local",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F7_Flujo_de_inversion_de_extranjera_de_cartera_en_el_mercado_local%2F1_Flujo_de_inversion_extranjera_de_cartera_en_el_mercado_local_colombiano_reportado_en_la_balanza_de_pagos_de_Colombia",
+    "info": "Serie disponible desde 2015"
+  },
+  {
+    "dashboard_id": 4284,
+    "menu_id": 428,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Encuesta de Tráfico Fronterizo (ETF)",
+    "name": "Frecuencia semanal del viaje en la semana de la encuesta",
+    "url_slug": "etf_frecuencia_semanal_del_viaje",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F3_Encuesta_de_trafico_fronterizo%2F1_ETF_Frecuencia_semanal_del_viaje_en_la_semana_de_la_encuesta",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4283,
+    "menu_id": 428,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Encuesta de Tráfico Fronterizo (ETF)",
+    "name": "Número de viajeros y vehículos que transitan",
+    "url_slug": "etf_numero_de_viajeros_y_vehiculos_que_transitan",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F3_Encuesta_de_trafico_fronterizo%2F2_ETF_Numero_de_viajeros_y_vehiculos_que_transitan",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4282,
+    "menu_id": 428,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Encuesta de Tráfico Fronterizo (ETF)",
+    "name": "Porcentaje de viajeros por motivo viaje",
+    "url_slug": "etf_porcentaje_de_viajeros_por_motivo_viaje",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F3_Encuesta_de_trafico_fronterizo%2F3_ETF_Porcentaje_de_viajeros_por_motivo_viaje",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4281,
+    "menu_id": 428,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Sector externo > Encuesta de Tráfico Fronterizo (ETF)",
+    "name": "Viajeros que pernoctan, que no pernoctan y promedio de viajes",
+    "url_slug": "etf_viajeros_que_percnotan_y_no_percnotan",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F4_Sector_Externo_tasas_de_cambio_y_derivados%2F2_Sector_Externo%2F3_Encuesta_de_trafico_fronterizo%2F4_ETF_Viajeros_que_percnotan_que_no_percnotan_y_promedio_de_viajes",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4160103,
+    "menu_id": 41601,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Derivados > Mercado de derivados > Series del mercado de forwards USD-COP (Disponible desde 2005)",
+    "name": "Informe diario, montos, saldos, devaluaciones y vencimientos (Información disponible desde 2016) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/mercado_derivados/series-historico-forward-desde-2016.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4160102,
+    "menu_id": 41601,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Derivados > Mercado de derivados > Series del mercado de forwards USD-COP (Disponible desde 2005)",
+    "name": "Montos, saldos y devaluaciones (Información disponible desde 2005 hasta 2015) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/mercado_derivados/series-historico-forward-2005-2015.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 4160203,
+    "menu_id": 41602,
+    "menu_path": "Sector externo, tasas de cambio y derivados > Derivados > Mercado de derivados > Otras series del mercado de derivados (Disponible desde 2005)",
+    "name": "Series mensuales del mercado de derivados (Información disponible desde 2005) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/sector_externo_tasas_cambio_derivados/mercado_derivados/series_historico_otros_derivados.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 5010102,
+    "menu_id": 50101,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Metodología 1993",
+    "name": "Saldos y flujos por subsector  (Información no vigente desde 1996 hasta 2015)",
+    "url_slug": "saldos_y_flujos_por_subsector",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F4_Cuentas_Financieras%2F1_Saldos_y_flujos_Metodologia_1993%2F2_Saldos_y_flujos_por_subsector",
+    "info": "Información no vigente desde 1996 hasta 2015"
+  },
+  {
+    "dashboard_id": 5010101,
+    "menu_id": 50101,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Metodología 1993",
+    "name": "Saldos y flujos por sector  (Información no vigente desde 1996 hasta 2014)",
+    "url_slug": "saldos_y_ flujos_por_sector",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F4_Cuentas_Financieras%2F1_Saldos_y_flujos_Metodologia_1993%2F1_Saldos_y_%20flujos_por_sector",
+    "info": "Información no vigente desde 1996 hasta 2014"
+  },
+  {
+    "dashboard_id": 5010202,
+    "menu_id": 50102,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Metodología 2008",
+    "name": "Saldos y flujos por sector y contraparte  (Información disponible desde 2015)",
+    "url_slug": "saldos_y_flujos_por_sector_y_contraparte",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F4_Cuentas_Financieras%2F2_Saldos_y_flujos_Metodologia_2008%2F2_Saldos_y_flujos_por_sector_y_contraparte",
+    "info": "Información disponible desde 2015"
+  },
+  {
+    "dashboard_id": 5010201,
+    "menu_id": 50102,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Metodología 2008",
+    "name": "Saldos y flujos por operación  (Información disponible desde 2015)",
+    "url_slug": "saldos_y_flujos_por_operacion",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F4_Cuentas_Financieras%2F2_Saldos_y_flujos_Metodologia_2008%2F1_Saldos_y_flujos_por_operacion",
+    "info": "Información disponible desde 2015"
+  },
+  {
+    "dashboard_id": 5010200,
+    "menu_id": 50102,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Metodología 2008",
+    "name": "Saldos por sectores institucionales (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/actividad_economica_mercado_laboral_cuentas_financieras/cuentas_financieras_saldos_flujos/saldos_por_sectores_institucionales.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 501032,
+    "menu_id": 50103,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Series trimestrales integradas con el DANE (Series disponibles desde 2014)",
+    "name": "Cuentas nacionales integradas por sector institucional (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/actividad_economica_mercado_laboral_cuentas_financieras/cuentas_financieras_saldos_flujos/flujos_cuentas_nacionales_integradas_sector_institucional.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 501031,
+    "menu_id": 50103,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Series trimestrales integradas con el DANE (Series disponibles desde 2014)",
+    "name": "Cuentas nacionales integradas por grandes sectores información (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/actividad_economica_mercado_laboral_cuentas_financieras/cuentas_financieras_saldos_flujos/flujos_cuentas_nacionales_integradas_grandes_sectores.xlsx",
+    "info": ""
+  },
+  {
+    "dashboard_id": 501041,
+    "menu_id": 50104,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Cuentas financieras_Saldos y Flujos > Boletín técnico, comunicado y rueda de prensa",
+    "name": "Histórico_Boletín de las Cuentas Nacionales Financieras por Sector Institucional  (Datos trimestrales comprendidos entre el primer trimestre de 2016 y el primer trimestre de 2026)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/estadisticas-economicas/detalle-boletines?boletin=BOLETIN_SALDOS_FLUJOS",
+    "info": "Datos trimestrales comprendidos entre el primer trimestre de 2016 y el primer trimestre de 2026"
+  },
+  {
+    "dashboard_id": 5020101,
+    "menu_id": 50201,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Tasa de ocupación y desempleo",
+    "name": "Total nacional / 7 o 13 áreas metropolitanas  (Información Mensual disponible desde enero de 2001 hasta mayo de 2026)",
+    "url_slug": "ocupacion_y_desempleo_total_nacional",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F2_Ocupacion_y_desempleo%2F1_Ocupacion_y_desempleo_total_nacional_7_o_13_areas_metropolitanas",
+    "info": "15313"
+  },
+  {
+    "dashboard_id": 5020201,
+    "menu_id": 50202,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Vacantes u ofertas de empleo",
+    "name": "Según anuncios de prensa impresa  (Información Mensual disponible desde enero de 1976 hasta junio de 2026)",
+    "url_slug": "vacantes",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F2_Ocupacion_y_desempleo%2F2_Vacantes",
+    "info": "16573"
+  },
+  {
+    "dashboard_id": 5020306,
+    "menu_id": 50203,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Salarios",
+    "name": "Mínimo legal anual  (Información Anual disponible desde 2025 hasta 2025)",
+    "url_slug": "salario_minimo",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F3_Salarios%2F1_Salario_minimo",
+    "info": "15416"
+  },
+  {
+    "dashboard_id": 5020305,
+    "menu_id": 50203,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Salarios",
+    "name": "Índice de salarios reales y nominales histórico",
+    "url_slug": "indice_de_salarios_nominales_y_reales",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F3_Salarios%2F2_Indice_de_salarios_nominales_y_reales_historico",
+    "info": "19031"
+  },
+  {
+    "dashboard_id": 5020304,
+    "menu_id": 50203,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Salarios",
+    "name": "Índice de salarios nominales según sectores de actividad económica (Base 2019 = 100) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/actividad_economica_mercado_laboral_cuentas_financieras/salarios/indice_salarios_nominales_sectores_actividad_economica_base_2019.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 5020303,
+    "menu_id": 50203,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Salarios",
+    "name": "Índice de salarios reales de la industria manufacturera (base 2018=100) (Excel)",
+    "url_slug": "",
+    "url_encoded": "https://suameca.banrep.gov.co/archivos/actividad_economica_mercado_laboral_cuentas_financieras/salarios/indice_salarios_reales_sectores_industria_manufacturera_base_2018.xls",
+    "info": ""
+  },
+  {
+    "dashboard_id": 502041,
+    "menu_id": 50204,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Mercado laboral y población > Población",
+    "name": "Población total Colombia  (Información Anual disponible desde 1950 hasta 2025)",
+    "url_slug": "poblacion",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F1_Poblacion%2F1_Poblacion",
+    "info": "16610"
+  },
+  {
+    "dashboard_id": 50316,
+    "menu_id": 5031,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2015",
+    "name": "Total y por habitante a precios corrientes y constantes  (Información Trimestral disponible desde 31 de marzo  de  2005 hasta 31 de marzo  de  2026)",
+    "url_slug": "pib_total_y_por_habitante_base_2015",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F5_Producto_Interno_Bruto_Metodologia_anno_base_2015%2F6_PIB_2015_Producto_interno_bruto_total_y_por_habitante_Metodologia_2015",
+    "info": "15153"
+  },
+  {
+    "dashboard_id": 50315,
+    "menu_id": 5031,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2015",
+    "name": "Grandes ramas de actividades económicas a precios corrientes y constantes trimestral  (Información Trimestral disponible desde 31 de marzo  de  2005 hasta 31 de marzo  de  2026)",
+    "url_slug": "pib_grandes_ramas_de_actividades_economicas_trimestral_base_2015",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F5_Producto_Interno_Bruto_Metodologia_anno_base_2015%2F3_PIB_2015_Producto_Interno_Bruto_grandes_ramas_de_actividades_economicas_trimestral",
+    "info": "15153"
+  },
+  {
+    "dashboard_id": 50314,
+    "menu_id": 5031,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2015",
+    "name": "Grandes ramas de actividades económicas a precios corrientes y constantes anual  (Información Trimestral disponible desde 31 de marzo  de  2005 hasta 31 de marzo  de  2026)",
+    "url_slug": "pib_grandes_ramas_de_actividades_economicas_anual_base_2015",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F5_Producto_Interno_Bruto_Metodologia_anno_base_2015%2F2_PIB_2015_Producto_Interno_Bruto_grandes_ramas_de_actividades_economicas_anual",
+    "info": "15153"
+  },
+  {
+    "dashboard_id": 50313,
+    "menu_id": 5031,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2015",
+    "name": "Ramas de actividades económicas a precios corrientes y constantes trimestral  (Información Trimestral disponible desde 31 de marzo  de  2005 hasta 31 de marzo  de  2026)",
+    "url_slug": "pib_ramas_de_actividades_economicas_trimestral_base_2015",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F5_Producto_Interno_Bruto_Metodologia_anno_base_2015%2F5_PIB_2015_Producto_Interno_Bruto_ramas_de_actividades_economicas_trimestral",
+    "info": "15153"
+  },
+  {
+    "dashboard_id": 50312,
+    "menu_id": 5031,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2015",
+    "name": "Ramas de actividades económicas a precios corrientes y constantes anual  (Información Trimestral disponible desde 31 de marzo  de  2005 hasta 31 de marzo  de  2026)",
+    "url_slug": "pib_ramas_de_actividades_economicas_anual_base_2015",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F5_Producto_Interno_Bruto_Metodologia_anno_base_2015%2F4_PIB_2015_Producto_Interno_Bruto_ramas_de_actividades_economicas_anual",
+    "info": "15153"
+  },
+  {
+    "dashboard_id": 50311,
+    "menu_id": 5031,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2015",
+    "name": "Oferta y demanda finales en el territorio nacional a precios corrientes y constantes  (Información Trimestral disponible desde 31 de marzo  de  2005 hasta 31 de marzo  de  2026)",
+    "url_slug": "pib_oferta_y_demanda_finales_base_2015",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F5_Producto_Interno_Bruto_Metodologia_anno_base_2015%2F1_PIB_2015_Oferta_y_demanda_finales_en_el_territorio_nacional_Metodologia_2015",
+    "info": "15153"
+  },
+  {
+    "dashboard_id": 50324,
+    "menu_id": 5032,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2005",
+    "name": "Total y por habitante a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2017)",
+    "url_slug": "pib_total_y_por_habitante_base_2005",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F4_Producto_Interno_Bruto_Metodologia_anno_base_2005%2F1_Producto_Interno_Bruto_total_y_por_habitante_a_precios_corrientes_Metodologia_2005",
+    "info": "Información no vigente desde 2000 hasta 2017"
+  },
+  {
+    "dashboard_id": 50323,
+    "menu_id": 5032,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2005",
+    "name": "Grandes ramas de actividades económicas a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2017)",
+    "url_slug": "pib_grandes_ramas_de_actividades_economicas_base_2005",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F4_Producto_Interno_Bruto_Metodologia_anno_base_2005%2F2_Producto_Interno_Bruto_precios_corrientes_grandes_ramas_de_actividades_economicas_Metodologia_2005",
+    "info": "Información no vigente desde 2000 hasta 2017"
+  },
+  {
+    "dashboard_id": 50322,
+    "menu_id": 5032,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2005",
+    "name": "Ramas de actividades económicas a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2017)",
+    "url_slug": "pib_precios_corrientes_ramas_de_actividades_economicas_base_2005",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F4_Producto_Interno_Bruto_Metodologia_anno_base_2005%2F4_Producto_Interno_Bruto_precios_corrientes_ramas_de_actividades_economicas_Metodologia_2005",
+    "info": "Información no vigente desde 2000 hasta 2017"
+  },
+  {
+    "dashboard_id": 50321,
+    "menu_id": 5032,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2005",
+    "name": "Oferta y demanda finales en el territorio nacional a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2017)",
+    "url_slug": "pib_oferta_y_demanda_finales_base_2005",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F4_Producto_Interno_Bruto_Metodologia_anno_base_2005%2F3_Oferta_y_demanda_finales_en_el_territorio_nacional_a_precios_constantes_Metodologia_2005",
+    "info": "Información no vigente desde 2000 hasta 2017"
+  },
+  {
+    "dashboard_id": 50339,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Total y por habitante a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2009)",
+    "url_slug": "pib_total_y_por_habitante_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F1_Producto_Interno_Bruto_total_y_por_habitante_Metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2009"
+  },
+  {
+    "dashboard_id": 50338,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Grandes ramas de actividades económicas a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2009)",
+    "url_slug": "pib_grandes_ramas_de_actividades_economicas_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F2_Producto_Interno_Bruto_grandes_ramas_de_actividades_economicas_Metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2009"
+  },
+  {
+    "dashboard_id": 50337,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Ramas de actividades económicas a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2009)",
+    "url_slug": "pib_ramas_de_actividades_economicas_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F3_Producto_Interno_Bruto_ramas_de_actividades_economicas_Metodologia_2000&hasTabs=true&idCanva=1",
+    "info": "Información no vigente desde 2000 hasta 2009"
+  },
+  {
+    "dashboard_id": 50336,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Oferta y demanda finales en el territorio nacional a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2007)",
+    "url_slug": "pib_oferta_y_demanda_finales_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F5_Producto_Interno_Bruto_Oferta_y_demanda_finales_en_el_territorio_nacional_Metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2007"
+  },
+  {
+    "dashboard_id": 50335,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Oferta y demanda totales en el territorio nacional a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2007)",
+    "url_slug": "pib_oferta_y_demanda_totales_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F4_Producto_Interno_Bruto_Oferta_y_demanda_totales_en_el_territorio_nacional_Metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2007"
+  },
+  {
+    "dashboard_id": 50334,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Índice de precios implícitos de la oferta y demanda finales en el territorio nacional  (Información no vigente desde 2000 hasta 2007)",
+    "url_slug": "pib_indice_de_precios_implicitos_oferta_demanda_finales_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F6_Producto_Interno_Bruto_Indice_de_precios_implicitos_de_la_oferta_y_demanda_finales_en_el_territorio_nacional_Metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2007"
+  },
+  {
+    "dashboard_id": 50333,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Índice de precios implícitos de la oferta y demanda totales en el territorio nacional  (Información no vigente desde 2000 hasta 2007)",
+    "url_slug": "pib_indice_de_precios_implicitos_oferta_demanda_totales_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F7_Producto_Interno_Bruto_Indice_de_precios_implicitos_de_la_oferta_y_demanda_totales_en_el_territorio_nacional_metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2007"
+  },
+  {
+    "dashboard_id": 50332,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Índice de precios implícitos del PIB por secciones de la CIIU adaptada para Colombia a precios corrientes y constantes  (Información no vigente desde 2000 hasta 2007)",
+    "url_slug": "pib_indice_de_precios_implicitos_secciones_de_la_ciiu_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F8_Producto_Interno_Bruto_Indice_de_precios_implicitos_del_PIB_por_secciones_de_la_CIIU_adaptada_para_Colombia_metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2007"
+  },
+  {
+    "dashboard_id": 50331,
+    "menu_id": 5033,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 2000",
+    "name": "Gastos y producto interno bruto a precios constantes  (Información no vigente desde 2000 hasta 2007)",
+    "url_slug": "pib_gastos_y_producto_interno_bruto_base_2000",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F3_Producto_Interno_Bruto_Metodologia_anno_base_2000%2F9_Producto_Interno_Bruto_Gastos_y_producto_interno_bruto_metodologia_2000",
+    "info": "Información no vigente desde 2000 hasta 2007"
+  },
+  {
+    "dashboard_id": 503415,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Total y por habitante a precios corrientes y constantes  (Información no vigente desde 1990 hasta 2007)",
+    "url_slug": "pib_total_y_por_habitante_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F15_PIB_Total_y_por_habitante_a_precios_corrientes_y_constantes",
+    "info": "Información no vigente desde 1990 hasta 2007"
+  },
+  {
+    "dashboard_id": 503414,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Grandes ramas de actividades económicas a precios corrientes y constantes anual  (Información no vigente desde 1994 hasta 2007)",
+    "url_slug": "pib_grandes_ramas_de_actividades_economicas_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F9_PIB_Precios_constantes_y_corrientes_grandes_ramas_de_actividades_economicas_anual_selector",
+    "info": "Información no vigente desde 1994 hasta 2007"
+  },
+  {
+    "dashboard_id": 503413,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Grandes ramas de actividades económicas a precios corrientes y constantes trimestral  (Información no vigente desde 1994 hasta 2007)",
+    "url_slug": "pib_grandes_ramas_de_actividades_economicas_trimestral_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F10_PIB_Precios_constantes_y_corrientes_grandes_ramas_de_actividades_economicas_trimestral_selector",
+    "info": "Información no vigente desde 1994 hasta 2007"
+  },
+  {
+    "dashboard_id": 503412,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Precios constantes ramas de actividades economicas anual  (Información no vigente desde 1994 hasta 2007)",
+    "url_slug": "pib_ramas_de_actividades_economicas_anual_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F7_PIB_Precios_constantes_ramas_de_actividades_economicas_anual_selector",
+    "info": "Información no vigente desde 1994 hasta 2007"
+  },
+  {
+    "dashboard_id": 503411,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Precios constantes ramas de actividades economicas trimestral  (Información no vigente desde 1994 hasta 2007)",
+    "url_slug": "pib_ramas_de_actividades_economicas_trimestral_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F8_PIB_Precios_constantes_ramas_de_actividades_economicas_trimestral_selector",
+    "info": "Información no vigente desde 1994 hasta 2007"
+  },
+  {
+    "dashboard_id": 503410,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Cuenta de producción y generación del ingreso por rama de actividad económica a precios corrientes y constantes  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_cuenta_de_produccion_y_generacion_del_ingreso_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F1_PIB_Cuenta_de_produccion_y_generacion_del_ingreso_por_rama_de_actividad_economica_a_precios_corrientes_y_constantes",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503409,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Gastos y Producto Interno Bruto a precios constantes  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_gastos_y_precios_constantes_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F2_PIB_Gastos_y_Producto_Interno_Bruto_a_precios_constantes",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503408,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Índice de precios implícitos de la oferta y demanda finales en el territorio nacional  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_oferta_y_demanda_finales_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F3_PIB_Indice_de_precios_implicitos_de_la_oferta_y_demanda_finales_en_el_territorio_nacional",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503407,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Índice de precios implicitos de la oferta y la demanda totales en territorio nacional  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_oferta_y_la demanda_totales_en_territorio_nacional_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F4_PIB_Indice_de_precios_implicitos_de_la_oferta_y_la%20demanda_totales_en_territorio_nacional",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503406,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Por secciones de la CIIU adaptada para Colombia a precios corrientes y constantes  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_por_secciones_de_la_ciiu_precios_corrientes_y_constantes_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F5_PIB_por_secciones_de_la_CIIU_adaptada_para_Colombia_a_precios_corrientes_y_constantes",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503405,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Por secciones de la CIIU adaptada para Colombia a precios implícitos  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_por_secciones_de_la_ciiu_precios_implicitos_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F6_PIB_por_secciones_de_la_CIIU_adaptada_para_Colombia_a_precios_implicitos",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503403,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Precios corrientes y constantes oferta y demanda finales en el territorio nacional  (Información no vigente desde 1994 hasta 2007)",
+    "url_slug": "pib_oferta_y_demanda_finales_variacion_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F12_PIB_Precios_corrientes_y_constantes_oferta_y_demanda_finales_en_el_territorio_nacional_variacion_selector",
+    "info": "Información no vigente desde 1994 hasta 2007"
+  },
+  {
+    "dashboard_id": 503402,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Oferta y demanda totales en el territorio nacional a precios corrientes y constantes  (Información no vigente desde 1990 hasta 2005)",
+    "url_slug": "pib_oferta_y_demanda_totales_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F13_PIB_precios_corrientes_y_constantes_oferta_y_demanda_totales_en_el_territorio_nacional",
+    "info": "Información no vigente desde 1990 hasta 2005"
+  },
+  {
+    "dashboard_id": 503401,
+    "menu_id": 5034,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1994",
+    "name": "Principales agregados macroeconómicos a precios corrientes  (Información no vigente desde 1994 hasta 2005)",
+    "url_slug": "pib_principales_agregados_macroeconomicos_base_1994",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F2_Producto_Interno_Bruto_Metodologia_anno_base_1994%2F14_PIB_Principales_agregados_macroeconomicos_a_precios_corrientes",
+    "info": "Información no vigente desde 1994 hasta 2005"
+  },
+  {
+    "dashboard_id": 50351,
+    "menu_id": 5035,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Producto Interno Bruto (PIB) > Metodología 1975",
+    "name": "Total y por habitante a precios corrientes y constantes  (Información no vigente desde 1970 hasta 1995)",
+    "url_slug": "pib_total_y_por_habitante_base_1975",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F5_PIB%2F1_Producto_Interno_Bruto_Metodologia_anno_base_1975%2F1_PIB_Total_y_por_habitante_a_precios_corrientes_y_constantes",
+    "info": "Información no vigente desde 1970 hasta 1995"
+  },
+  {
+    "dashboard_id": 5065,
+    "menu_id": 506,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Índice de producción industrial",
+    "name": "Total industrial",
+    "url_slug": "produccion_industrial_total",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F6_Produccion_Industrial%2F2_Total_industrial",
+    "info": "17662"
+  },
+  {
+    "dashboard_id": 5064,
+    "menu_id": 506,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Índice de producción industrial",
+    "name": "Total nacional y según clases industriales (Base 2018=100)",
+    "url_slug": "produccion_industrial_total_nacional_base_2018",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F6_Produccion_Industrial%2F3_Total_nacional_y_segun_clases_industriales_(Base_2018%3D100)",
+    "info": "17663"
+  },
+  {
+    "dashboard_id": 5063,
+    "menu_id": 506,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Índice de producción industrial",
+    "name": "Total nacional y según clases industriales (Base 2014=100)",
+    "url_slug": "produccion_industrial_total_nacional_base_2014",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F6_Produccion_Industrial%2F4_Total_nacional_y_segun_clases_industriales_(Base_2014%3D100)",
+    "info": "17664"
+  },
+  {
+    "dashboard_id": 5062,
+    "menu_id": 506,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Índice de producción industrial",
+    "name": "Total y principales sectores",
+    "url_slug": "produccion_industrial_total_y_principales_sectores",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F6_Produccion_Industrial%2F1_Total_y_principales_sectores",
+    "info": "17665"
+  },
+  {
+    "dashboard_id": 5061,
+    "menu_id": 506,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Índice de producción industrial",
+    "name": "Producción de algunos bienes de la industria",
+    "url_slug": "produccion_industrial_de_algunos_bienes_de_la_industria",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F6_Produccion_Industrial%2F5_Produccion_de_algunos_bienes_de_la_industria",
+    "info": "17666"
+  },
+  {
+    "dashboard_id": 50702,
+    "menu_id": 507,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Economía Regional",
+    "name": "Pulso Económico Regional – Resultados agregados nacionales  (Información Mensual disponible desde diciembre de 2012 hasta mayo de 2026)",
+    "url_slug": "pulso_economico_regional_por_agregados",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F7_Actividad_Economica_regional%2F1_Pulso_economico_Regional_PER_Agregados",
+    "info": "16636"
+  },
+  {
+    "dashboard_id": 50701,
+    "menu_id": 507,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Economía Regional",
+    "name": "Pulso Económico Regional – Resultados regionales  (Información Mensual disponible desde diciembre de 2012 hasta mayo de 2026)",
+    "url_slug": "pulso_economico_regional_por_regiones",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F5_Actividad_Economica_mercado_laboral_y_cuentas_financieras%2F7_Actividad_Economica_regional%2F2_Pulso_economico_Regional_PER_Regiones",
+    "info": "16638"
+  },
+  {
+    "dashboard_id": 50700,
+    "menu_id": 507,
+    "menu_path": "Actividad económica, mercado laboral y cuentas financieras > Economía Regional",
+    "name": "Pulso Económico Regional - I trimestre de 2026",
+    "url_slug": "",
+    "url_encoded": "https://doi.org/q374",
+    "info": ""
+  },
+  {
+    "dashboard_id": 60103,
+    "menu_id": 601,
+    "menu_path": "Sector público y deuda pública > Deuda pública",
+    "name": "Bid Ask Spread  (Información Diaria disponible desde 26 de diciembre  de  2012 hasta 03 de julio  de  2026)",
+    "url_slug": "deuda_publica_bid_ask_spread",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/1_Deuda_publica/1_Deuda_publica_Bid_Ask_Spread",
+    "info": "16720"
+  },
+  {
+    "dashboard_id": 60102,
+    "menu_id": 601,
+    "menu_path": "Sector público y deuda pública > Deuda pública",
+    "name": "Bonos Fogafín  (Información Diaria disponible desde 26 de diciembre  de  2012 hasta 03 de julio  de  2026)",
+    "url_slug": "deuda_publica_bonos_fogafin",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/1_Deuda_publica/2_Deuda_publica_Bonos_Fogafin",
+    "info": "16720"
+  },
+  {
+    "dashboard_id": 60101,
+    "menu_id": 601,
+    "menu_path": "Sector público y deuda pública > Deuda pública",
+    "name": "Tasas cero cupón TES  (Información Diaria disponible desde 02 de enero  de  2003 hasta 03 de julio  de  2026)",
+    "url_slug": "tasa_cero_cupon",
+    "url_encoded": "%2FEstadisticas_Banco_de_la_Republica%2F2_Tasas_de_interes_y_sector_financiero%2F4_TES%2F1_Tasa_cero_cupon",
+    "info": "15272"
+  },
+  {
+    "dashboard_id": 60205,
+    "menu_id": 602,
+    "menu_path": "Sector público y deuda pública > Gobierno Nacional Central",
+    "name": "Serie histórica balance fiscal  (Series anuales disponibles a partir del 31 de diciembre de 2004, trimestrales a partir del 31 de marzo de 2004 y mensuales a partir de 31 de enero de 2004)",
+    "url_slug": "gobierno_nacional_balance_fiscal",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/2_Gobierno_nacional_central/1_Serie_historica_balance_fiscal_gobierno_nacional_central",
+    "info": "Series anuales disponibles a partir del 31 de diciembre de 2004, trimestrales a partir del 31 de marzo de 2004 y mensuales a partir de 31 de enero de 2004"
+  },
+  {
+    "dashboard_id": 60204,
+    "menu_id": 602,
+    "menu_path": "Sector público y deuda pública > Gobierno Nacional Central",
+    "name": "Serie histórica Saldo de deuda total  (Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994)",
+    "url_slug": "gobierno_nacional_balance_saldo_deuda",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/2_Gobierno_nacional_central/2_Serie_historica_balance_saldo_deuda",
+    "info": "Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994"
+  },
+  {
+    "dashboard_id": 60203,
+    "menu_id": 602,
+    "menu_path": "Sector público y deuda pública > Gobierno Nacional Central",
+    "name": "Serie histórica Saldo de deuda externa  (Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994)",
+    "url_slug": "gobierno_nacional_balance_saldo_deuda_externa",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/2_Gobierno_nacional_central/3_Serie_historica_balance_saldo_deuda_externa",
+    "info": "Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994"
+  },
+  {
+    "dashboard_id": 60202,
+    "menu_id": 602,
+    "menu_path": "Sector público y deuda pública > Gobierno Nacional Central",
+    "name": "Serie histórica Saldo de deuda interna  (Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994)",
+    "url_slug": "gobierno_nacional_balance_saldo_deuda_interna",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/2_Gobierno_nacional_central/4_Serie_historica_balance_saldo_deuda_interna",
+    "info": "Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994"
+  },
+  {
+    "dashboard_id": 60201,
+    "menu_id": 602,
+    "menu_path": "Sector público y deuda pública > Gobierno Nacional Central",
+    "name": "Serie histórica Saldo de deuda garantizada  (Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994)",
+    "url_slug": "gobierno_nacional_balance_deuda_garantizada",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/2_Gobierno_nacional_central/5_Serie_historica_balance_saldo_deuda_garantizada",
+    "info": "Series anuales disponibles a partir del 31 de diciembre de 1970 y trimestrales a partir del 31 de marzo de 1994"
+  },
+  {
+    "dashboard_id": 60301,
+    "menu_id": 603,
+    "menu_path": "Sector público y deuda pública > Sector público no financiero",
+    "name": "Sector público no financiero  (Series disponibles a partir del 31 de diciembre de 1995)",
+    "url_slug": "deuda_publica_sector_publico_no_financiero",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/4_Sector_publico_no_financiero/1_Deuda_publica_sector_publico_no_financiero",
+    "info": "Series disponibles a partir del 31 de diciembre de 1995"
+  },
+  {
+    "dashboard_id": 60401,
+    "menu_id": 604,
+    "menu_path": "Sector público y deuda pública > Subastas administradas / TES",
+    "name": "Subastas administradas TES  (Series disponibles a partir del 05 de enero de 2006)",
+    "url_slug": "subastas_administradas",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/5_Subastas_administradas(TES)/1_Subastas_administradas&hasTabs=true&idCanva=1",
+    "info": "Series disponibles a partir del 05 de enero de 2006"
+  },
+  {
+    "dashboard_id": 6052,
+    "menu_id": 605,
+    "menu_path": "Sector público y deuda pública > Gobiernos territoriales",
+    "name": "Situación fiscal  (Series no vigentes desde 1987 hasta 2009)",
+    "url_slug": "deuda_publica_situacion_fiscal",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/3_Gobierno_territoriales/2_Deuda_publica_situacion_fiscal",
+    "info": "Series no vigentes desde 1987 hasta 2009"
+  },
+  {
+    "dashboard_id": 6051,
+    "menu_id": 605,
+    "menu_path": "Sector público y deuda pública > Gobiernos territoriales",
+    "name": "Gasto sectorial  (Series no vigentes desde 1987 hasta 2009)",
+    "url_slug": "deuda_publica_gasto_sectorial",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/3_Gobierno_territoriales/1_Deuda_publica_gasto_sectorial",
+    "info": "Series no vigentes desde 1987 hasta 2009"
+  },
+  {
+    "dashboard_id": 6061,
+    "menu_id": 606,
+    "menu_path": "Sector público y deuda pública > Subastas del Fondo de Reserva para la Estabilización de la Cartera Hipotecaria (FRECH)",
+    "name": "Subastas FRECH  (Serie no vigente desde 17 de julio del 2009 y el 20 de agosto del 2021)",
+    "url_slug": "frech",
+    "url_encoded": "/Estadisticas_Banco_de_la_Republica/6_Sector_Publico_y_Deuda_Publica/7_Frech/1_Frech",
+    "info": "Serie no vigente desde 17 de julio del 2009 y el 20 de agosto del 2021"
+  }
+]

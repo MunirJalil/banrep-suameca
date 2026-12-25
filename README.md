@@ -78,8 +78,8 @@ Saves to `data/daily_snapshot.json` and individual series files.
 | 15270 | Inflación total | Monthly |
 | 853 | Meta de inflación | Annual |
 | 15271 | PIB (GDP growth) | Quarterly |
-| 15312 | Tasa de ocupación | Monthly |
-| 15313 | Tasa de desempleo | Monthly |
+| 15312 | Tasa de desempleo | Monthly |
+| 15313 | Tasa de ocupación | Monthly |
 | 15136 | Balanza de pagos cta corriente | Quarterly |
 
 ## API Reference
